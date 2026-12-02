@@ -31,6 +31,19 @@ public class PlotController : MonoBehaviour, IPointerClickHandler
     // ========= Hiển thị / Đóng Menu tương tác ==========
     public void OnPointerClick(PointerEventData eventData) 
     {
+        if (PlotManager.Instance.isClearMode)
+        {
+            ConfirmationPopup confirmationPopup = PlotManager.Instance.donDepConfirmation;
+            confirmationPopup.SetUp(
+                "Xác nhận xóa cây?\n (Không khôi phục hạt giống)",
+                () => DonDep()
+            );
+            UIManager.Instance.OpenPanel(confirmationPopup);
+            
+            // Đổi trạng thái isClearMode và donDepB
+            PlotManager.Instance.OnDonDepB();
+            return;
+        }
         // Ghi nhận ô đất này là ô đất đang được người chơi chọn
         if (PlotManager.Instance != null) PlotManager.Instance.SelectPlot(this);
         if (actionMenu != null && !actionMenu.activeSelf) 
@@ -44,12 +57,12 @@ public class PlotController : MonoBehaviour, IPointerClickHandler
     }
 
     // ======= Xử lý gieo hạt giống vào ô đất =========
-    public void GieoHat(PlantData data)
+    public void GieoHat(SeedData data)
     {
         if (!plant.activeSelf) plant.SetActive(true);
 
-        plantController.Plant(data);
-        Debug.Log($"Đã gieo hạt '{data.Name}' vào ô đất!");
+        plantController.Plant(data.plantData);
+        // Inventory.Instance.
         DisableActionMenu();
     }
 

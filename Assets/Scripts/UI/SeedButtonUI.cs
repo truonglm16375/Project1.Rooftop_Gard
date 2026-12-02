@@ -4,7 +4,7 @@ using TMPro; // for TextMeshProUGUI datatype
 using System; // for Action 
 public class SeedButtonUI : MonoBehaviour
 {   
-    private PlantData plantData;
+    private SeedData seedData;
     [SerializeField] private Image iconImg;
     [SerializeField] private TextMeshProUGUI nameText;
     [SerializeField] private Button button;
@@ -13,12 +13,12 @@ public class SeedButtonUI : MonoBehaviour
     {
         
     }
-    public void SetUp(PlantData data)
+    public void SetUp(SeedData data)
     {
         // Gán giá trị cho thuộc tính của button
-        iconImg.sprite = data.icon;
-        nameText.text = data.Name;
-        plantData = data;
+        iconImg.sprite = data.itemIcon;
+        nameText.text = data.itemName;
+        seedData = data;
 
         // Khi click sẽ gọi hàm gieo hạt, và đóng seedMenu qua UIManager
         button.onClick.RemoveAllListeners();
@@ -30,6 +30,6 @@ public class SeedButtonUI : MonoBehaviour
     // Chỉ định PlotManager thực hiện Gieo hạt
     private void GieoHat()
     {
-        PlotManager.Instance.GieoHat(plantData);
+        PlotManager.Instance.GieoHat(seedData);
     }
 }

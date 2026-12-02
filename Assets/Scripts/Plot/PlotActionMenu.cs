@@ -12,7 +12,6 @@ public class PlotActionMenu : MonoBehaviour
     [SerializeField] private Button gieoHatB;
     [SerializeField] private Button tuoiNuocB;
     [SerializeField] private Button thuHoachB;
-    [SerializeField] private Button donDepB;
 
     [Header("Tùy chọn hiển thị")]
     [Tooltip("Nếu true, nút không thỏa mãn sẽ bị ẩn (SetActive false). Nếu false, nút chỉ bị mờ/vô hiệu hóa click (interactable = false)")]
@@ -38,7 +37,6 @@ public class PlotActionMenu : MonoBehaviour
         if (gieoHatB != null) gieoHatB.onClick.AddListener(OnGieoHatB);
         if (tuoiNuocB != null) tuoiNuocB.onClick.AddListener(OnTuoiNuocB);
         if (thuHoachB != null) thuHoachB.onClick.AddListener(OnThuHoachB);
-        if (donDepB != null) donDepB.onClick.AddListener(OnDonDepB);
 
         // Lắng nghe khi cây đổi trạng thái để cập nhật nút tức thời
         PlantController.OnPlantStateChanged += HandlePlantStateChanged;
@@ -53,7 +51,6 @@ public class PlotActionMenu : MonoBehaviour
         if (gieoHatB != null) gieoHatB.onClick.RemoveListener(OnGieoHatB);
         if (tuoiNuocB != null) tuoiNuocB.onClick.RemoveListener(OnTuoiNuocB);
         if (thuHoachB != null) thuHoachB.onClick.RemoveListener(OnThuHoachB);
-        if (donDepB != null) donDepB.onClick.RemoveListener(OnDonDepB);
 
         PlantController.OnPlantStateChanged -= HandlePlantStateChanged;
     }
@@ -78,10 +75,6 @@ public class PlotActionMenu : MonoBehaviour
     {
         return plotController != null && plotController.isPlanted && plotController.currentState == PlantState.Mature;
     }
-    public bool CanClear()
-    {
-        return plotController != null && plotController.isPlanted;
-    }
 
     // ==========================================
     // QUẢN LÝ TRẠNG THÁI BUTTON (INTERACTABLE)
@@ -91,7 +84,6 @@ public class PlotActionMenu : MonoBehaviour
         SetButtonState(gieoHatB, CanPlant());
         SetButtonState(tuoiNuocB, CanWater());
         SetButtonState(thuHoachB, CanHarvest());
-        SetButtonState(donDepB, CanClear());
     }
 
     private void SetButtonState(Button btn, bool isAllowed)
@@ -123,13 +115,6 @@ public class PlotActionMenu : MonoBehaviour
     {
         Debug.Log("Đã bấm nút Thu hoạch!");
         plotController.ThuHoach();
-        plotController.DisableActionMenu();
-    }
-
-    public void OnDonDepB()
-    {
-        Debug.Log("Đã bấm nút Don Dep!");
-        plotController.DonDep();
         plotController.DisableActionMenu();
     }
 }
