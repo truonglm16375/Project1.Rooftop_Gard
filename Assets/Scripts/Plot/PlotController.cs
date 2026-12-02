@@ -33,12 +33,10 @@ public class PlotController : MonoBehaviour, IPointerClickHandler
     {
         if (PlotManager.Instance.isClearMode)
         {
-            ConfirmationPopup confirmationPopup = PlotManager.Instance.donDepConfirmation;
-            confirmationPopup.SetUp(
-                "Xác nhận xóa cây?\n (Không khôi phục hạt giống)",
+            UIManager.Instance.ShowConfirmation(
+                "Xác nhận xóa cây? \n(Không hoàn trả hạt giống)",
                 () => DonDep()
             );
-            UIManager.Instance.OpenPanel(confirmationPopup);
             PlotManager.Instance.OnDonDepB(); // Return to normal state
             return;
         }

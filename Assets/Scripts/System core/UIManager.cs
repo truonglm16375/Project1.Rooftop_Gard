@@ -10,9 +10,12 @@ public class UIManager : MonoBehaviour
     [Header("Optional: Panel mở sẵn khi vào game")]
     [SerializeField] private BaseUIPanel initialPanel;
 
-    [Header("Cài đặt background blocker")]
+    [Header("Background blocker")]
     [SerializeField] private GameObject blocker;
     [SerializeField] private Button blockerButton;
+
+    [Header("Confirmation popup")]
+    [SerializeField] private ConfirmationPopup confirmationPopup;
 
     [Header("Main canvas")]
     [SerializeField] private GameObject staticCanvas;
@@ -40,7 +43,10 @@ public class UIManager : MonoBehaviour
     {
         if (initialPanel != null) OpenPanel(initialPanel);
         blocker.SetActive(false);
-        blockerButton.onClick.AddListener(CloseTopPanel);
+        blockerButton.onClick.AddListener(() => {
+            panelStack.Peek().onCancel();
+            CloseTopPanel();
+        });
         staticCanvas.SetActive(true);
         dynamicCanvas.SetActive(true);
         popupCanvas.SetActive(true);
@@ -114,6 +120,12 @@ public class UIManager : MonoBehaviour
         blocker.transform.SetSiblingIndex(targetIndex - 1);
     }
 
+    public void ShowConfirmation(string message, Action onConfirm, Action onCancel = null)
+    {
+        confirmationPopup.Setup(message, onConfirm, onCancel);
+        OpenPanel(confirmationPopup);
+    }
+
     public void CloseAll()
     {
         while (panelStack.Count > 0)
@@ -121,4 +133,4 @@ public class UIManager : MonoBehaviour
             panelStack.Pop().Hide();
         }
     }
-}
+}   

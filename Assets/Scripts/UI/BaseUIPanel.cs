@@ -57,6 +57,7 @@ public abstract class BaseUIPanel : MonoBehaviour
         Hide();
     }
 
+    public virtual void onCancel() { }
     protected virtual void BeforeShow() { }
     protected virtual void BeforeHide() { }
     protected virtual void OnShow() { }

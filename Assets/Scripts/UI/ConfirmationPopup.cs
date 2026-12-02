@@ -7,23 +7,24 @@ public class ConfirmationPopup : BaseUIPanel
 {
     [Header ("Confirmation Popup settings")]
     [SerializeField] private TextMeshProUGUI messageText;
-    [SerializeField] private Button yesButton;
-    [SerializeField] private Button noButton;
+    [SerializeField] private Button confirmButton;
+    [SerializeField] private Button cancelButton;
 
-    public void SetUp(string message, Action onConfirm)
+    public void Setup(string message, Action onConfirm, Action onCancel)
     {
         messageText.text = message;
-        yesButton.onClick.RemoveAllListeners();
-        yesButton.onClick.AddListener(() =>
+        confirmButton.onClick.RemoveAllListeners();
+        confirmButton.onClick.AddListener(() =>
         {
             UIManager.Instance.CloseTopPanel();
-            onConfirm?.Invoke(); // Thực thi hành động được truyền vào
+            onConfirm?.Invoke(); 
         });
 
-        noButton.onClick.RemoveAllListeners();
-        noButton.onClick.AddListener(() =>
+        cancelButton.onClick.RemoveAllListeners();
+        cancelButton.onClick.AddListener(() =>
         {
             UIManager.Instance.CloseTopPanel();
+            onCancel?.Invoke();
         });
     }
 
@@ -32,7 +33,6 @@ public class ConfirmationPopup : BaseUIPanel
         IsOpen = true;
         gameObject.SetActive(true);
     }
-
 
     override public void Hide()
     {
