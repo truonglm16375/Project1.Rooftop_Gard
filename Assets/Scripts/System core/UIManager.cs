@@ -60,7 +60,7 @@ public class UIManager : MonoBehaviour
         if (panel == null || panel.IsOpen) return;
         if (hidePrevious && panelStack.Count > 0) {
             BaseUIPanel topPanel = panelStack.Pop();
-            topPanel.Hide(false);
+            topPanel.Hide();
         }
         panel.Show();
         panelStack.Push(panel);
@@ -70,7 +70,7 @@ public class UIManager : MonoBehaviour
     {
         if (panelStack.Count == 0) return;
         BaseUIPanel topPanel = panelStack.Pop();
-        topPanel.Hide(false);
+        topPanel.Hide();
         if (panelStack.Count > 0 && !panelStack.Peek().IsOpen)
         {
             panelStack.Peek().Show();
@@ -84,7 +84,7 @@ public class UIManager : MonoBehaviour
         else
         {
             // Trường hợp hiếm: đóng một panel nằm kẹt ở giữa stack
-            panel.Hide(false);
+            panel.Hide();
             var temp = new Stack<BaseUIPanel>();
             while (panelStack.Count > 0)
             {
@@ -118,7 +118,7 @@ public class UIManager : MonoBehaviour
     {
         while (panelStack.Count > 0)
         {
-            panelStack.Pop().Hide(false);
+            panelStack.Pop().Hide();
         }
     }
 }

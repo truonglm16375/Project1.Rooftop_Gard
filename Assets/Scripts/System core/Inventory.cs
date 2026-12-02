@@ -59,4 +59,25 @@ public sealed class Inventory : MonoBehaviour
         ItemStack newStack = new ItemStack { data = itemToAdd, stock = amount };
         slots.Add(newStack);
     }
+
+    /// <summary>
+    /// Tru khong thanh cong thi tra ve false
+    /// </summary>
+    /// <param name="itemToAdd"></param>
+    /// <param name="amount"></param>
+    /// <returns></returns>
+    public bool SubstractItem(ItemData itemToAdd, int amount)
+    {
+        foreach (ItemStack slot in slots)
+        {
+            if (slot.data == itemToAdd)
+            {
+                if (slot.stock < amount) return false;
+                slot.stock -= amount;
+                if (slot.stock == 0) slots.Remove(slot);
+                return true;
+            }
+        }
+        return false;
+    }
 }

@@ -22,14 +22,8 @@ public class SeedButtonUI : MonoBehaviour
 
         // Khi click sẽ gọi hàm gieo hạt, và đóng seedMenu qua UIManager
         button.onClick.RemoveAllListeners();
-        button.onClick.AddListener(GieoHat);
+        button.onClick.AddListener(() => PlotManager.Instance.GieoHat(seedData));
         var seedMenu = GetComponentInParent<SeedMenuUI>();
         button.onClick.AddListener(() => UIManager.Instance.ClosePanel(seedMenu));
-    }
-
-    // Chỉ định PlotManager thực hiện Gieo hạt
-    private void GieoHat()
-    {
-        PlotManager.Instance.GieoHat(seedData);
     }
 }
