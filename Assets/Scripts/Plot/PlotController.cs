@@ -39,9 +39,7 @@ public class PlotController : MonoBehaviour, IPointerClickHandler
                 () => DonDep()
             );
             UIManager.Instance.OpenPanel(confirmationPopup);
-            
-            // Đổi trạng thái isClearMode và donDepB
-            PlotManager.Instance.OnDonDepB();
+            PlotManager.Instance.OnDonDepB(); // Return to normal state
             return;
         }
         // Ghi nhận ô đất này là ô đất đang được người chơi chọn
@@ -59,10 +57,9 @@ public class PlotController : MonoBehaviour, IPointerClickHandler
     // ======= Xử lý gieo hạt giống vào ô đất =========
     public void GieoHat(SeedData data)
     {
+        if (!Inventory.Instance.SubstractItem(data, 1)) return;
         if (!plant.activeSelf) plant.SetActive(true);
-
         plantController.Plant(data.plantData);
-        // Inventory.Instance.
         DisableActionMenu();
     }
 

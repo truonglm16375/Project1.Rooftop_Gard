@@ -5,6 +5,7 @@ using System;
 
 public class ConfirmationPopup : BaseUIPanel
 {
+    [Header ("Confirmation Popup settings")]
     [SerializeField] private TextMeshProUGUI messageText;
     [SerializeField] private Button yesButton;
     [SerializeField] private Button noButton;
