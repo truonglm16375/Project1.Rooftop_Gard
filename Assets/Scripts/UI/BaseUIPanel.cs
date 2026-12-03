@@ -1,12 +1,13 @@
+/// BaseUIPanel được viết cho các UI nhiều thành phần, có dùng CanvasGroup
+/// Các UI nhỏ lẻ vẫn có thể kế thừa tiện cho UIManager quản lý, những cần override Show() và Hide() cho hợp lý
+
 using UnityEngine;
 using UnityEngine.UI;
 
-[RequireComponent(typeof(CanvasGroup))]
 public abstract class BaseUIPanel : MonoBehaviour
 {
     protected CanvasGroup canvasGroup;
-    protected Canvas canvas;
-    public bool IsOpen { get; private set; }
+    public bool IsOpen { get; protected set; }
 
     [Header("Base UI Settings")]
     [SerializeField] protected Button closeButton; 
@@ -20,16 +21,14 @@ public abstract class BaseUIPanel : MonoBehaviour
             closeButton.onClick.AddListener(OnCloseButtonClicked);
         }
 
-        canvasGroup = GetComponent<CanvasGroup>();
-        canvas = GetComponent<Canvas>();
-
+        TryGetComponent<CanvasGroup>(out canvasGroup);
+        
         // Mặc định ẩn toàn bộ khi khởi tạo, UIManager sẽ quyết định mở cái nào
-        HideImmediate(false);
+        HideImmediate();
     }
 
     public virtual void Show()
     {
-        if(canvas != null && !canvas.enabled) canvas.enabled = true;
         IsOpen = true;
         canvasGroup.alpha = 1f;
         canvasGroup.interactable = true;
@@ -38,26 +37,28 @@ public abstract class BaseUIPanel : MonoBehaviour
         OnShow();
     }
 
-    public virtual void Hide(bool disableCanvas)
+    public virtual void Hide()
     {
-        HideImmediate(disableCanvas);
+        HideImmediate();
         OnHide();
     }
 
-    private void HideImmediate(bool disableCanvas)
+    protected virtual void HideImmediate()
     {
         IsOpen = false;
         canvasGroup.alpha = 0f;
         canvasGroup.interactable = false;
         canvasGroup.blocksRaycasts = false;
-        if (disableCanvas && canvas != null) canvas.enabled = false;
     }
 
     protected void OnCloseButtonClicked()
     {
-        Hide(false);
+        Hide();
     }
 
+    public virtual void onCancel() { }
+    protected virtual void BeforeShow() { }
+    protected virtual void BeforeHide() { }
     protected virtual void OnShow() { }
     protected virtual void OnHide() { }
 

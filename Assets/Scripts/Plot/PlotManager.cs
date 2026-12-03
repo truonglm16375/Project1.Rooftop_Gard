@@ -1,30 +1,49 @@
 using UnityEngine;
-
+using UnityEngine.UI;
+using System;
 public class PlotManager : MonoBehaviour
 {
-    public static PlotManager Instance {get ; private set;}
     private PlotController selectedPlot;
+    
+    [Header("Cấu hình Dọn Dẹp")]
+    public bool isClearMode = false;
+    public event Action<bool> OnClearModeChange;
 
-    private void Awake()
+    private static PlotManager _instance;
+    public static PlotManager Instance
     {
-        if (Instance != null && Instance != this)
+        get
         {
-            Destroy(gameObject);
-            return;
+            if (_instance == null)
+            {
+                _instance = FindFirstObjectByType<PlotManager>();
+            }
+            return _instance;
         }
-        Instance = this;
     }
 
+    private void OnEnable() {}
+
+    private void OnDisable() {}
+
+    public void ToggleClearMode()
+    {
+        if (selectedPlot != null) selectedPlot.DisableActionMenu();
+        isClearMode = !isClearMode;
+        OnClearModeChange?.Invoke(isClearMode);
+    }   
+    
     public void SelectPlot(PlotController plot)
     {
         selectedPlot = plot;
+        selectedPlot.DisableActionMenu();
     }
 
     // GieoHat cần qua trung gian SeedMenu nên yêu cầu PlotManager quản lý SelectedPlot
     // ThuHoach gọi trực tiếp PlotController
-    public void GieoHat(PlantData plantData)
+    public void GieoHat(SeedData data)
     {
-        selectedPlot.GieoHat(plantData);
+        selectedPlot.GieoHat(data);
         selectedPlot = null; 
     }
 
