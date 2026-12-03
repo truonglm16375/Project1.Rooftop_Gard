@@ -28,13 +28,13 @@ public class ConfirmationPopup : BaseUIPanel
         });
     }
 
-    override public void Show()
+    public override void Show()
     {
         IsOpen = true;
         gameObject.SetActive(true);
     }
 
-    override public void Hide()
+    protected override void HideImmediate()
     {
         IsOpen = false;
         gameObject.SetActive(false);

@@ -37,7 +37,7 @@ public class PlotController : MonoBehaviour, IPointerClickHandler
                 "Xác nhận xóa cây? \n(Không hoàn trả hạt giống)",
                 () => DonDep()
             );
-            PlotManager.Instance.OnDonDepB(); // Return to normal state
+            PlotManager.Instance.ToggleClearMode(); // Return to normal state
             return;
         }
         // Ghi nhận ô đất này là ô đất đang được người chơi chọn

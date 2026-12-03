@@ -1,41 +1,36 @@
 using UnityEngine;
 using UnityEngine.UI;
+using System;
 public class PlotManager : MonoBehaviour
 {
-    public static PlotManager Instance {get ; private set;}
     private PlotController selectedPlot;
     
     [Header("Cấu hình Dọn Dẹp")]
     public bool isClearMode = false;
-    [SerializeField] private Button donDepB;
-    [SerializeField] private Sprite normalSprite, activeSprite;
-    [SerializeField] public ConfirmationPopup donDepConfirmation;
+    public event Action<bool> OnClearModeChange;
 
-    private void Awake()
+    private static PlotManager _instance;
+    public static PlotManager Instance
     {
-        if (Instance != null && Instance != this)
+        get
         {
-            Destroy(gameObject);
-            return;
+            if (_instance == null)
+            {
+                _instance = FindFirstObjectByType<PlotManager>();
+            }
+            return _instance;
         }
-        Instance = this;
     }
 
-    private void OnEnable()
-    {
-        if (donDepB != null) donDepB.onClick.AddListener(OnDonDepB);
-    }
+    private void OnEnable() {}
 
-    private void OnDisable()
-    {
-        if (donDepB != null) donDepB.onClick.RemoveListener(OnDonDepB);
-    }
+    private void OnDisable() {}
 
-    public void OnDonDepB()
+    public void ToggleClearMode()
     {
         if (selectedPlot != null) selectedPlot.DisableActionMenu();
         isClearMode = !isClearMode;
-        donDepB.image.sprite = isClearMode ? activeSprite : normalSprite;
+        OnClearModeChange?.Invoke(isClearMode);
     }   
     
     public void SelectPlot(PlotController plot)

@@ -4,7 +4,6 @@
 using UnityEngine;
 using UnityEngine.UI;
 
-[RequireComponent(typeof(CanvasGroup))]
 public abstract class BaseUIPanel : MonoBehaviour
 {
     protected CanvasGroup canvasGroup;
@@ -22,8 +21,8 @@ public abstract class BaseUIPanel : MonoBehaviour
             closeButton.onClick.AddListener(OnCloseButtonClicked);
         }
 
-        canvasGroup = GetComponent<CanvasGroup>();
-
+        TryGetComponent<CanvasGroup>(out canvasGroup);
+        
         // Mặc định ẩn toàn bộ khi khởi tạo, UIManager sẽ quyết định mở cái nào
         HideImmediate();
     }
@@ -44,7 +43,7 @@ public abstract class BaseUIPanel : MonoBehaviour
         OnHide();
     }
 
-    private void HideImmediate()
+    protected virtual void HideImmediate()
     {
         IsOpen = false;
         canvasGroup.alpha = 0f;

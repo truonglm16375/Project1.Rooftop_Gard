@@ -992,7 +992,6 @@ MonoBehaviour:
   donDepB: {fileID: 1577030106}
   normalSprite: {fileID: 3428971836388287098, guid: 7fbeac3fd852fc74b91f8b47d2b5046c, type: 3}
   activeSprite: {fileID: 8807829645744329235, guid: 1e21ab9af60ff264c9159f9389bcab18, type: 3}
-  donDepConfirmation: {fileID: 0}
 --- !u!4 &525148212
 Transform:
   m_ObjectHideFlags: 0
@@ -2991,7 +2990,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Kh\xF4ng\n"
+  m_text: "H\u1EE7y\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: b72eed0f1b31ad647b0f2dceefd21e9c, type: 2}
   m_sharedMaterial: {fileID: -6846898887603250308, guid: b72eed0f1b31ad647b0f2dceefd21e9c, type: 2}
@@ -3341,6 +3340,7 @@ MonoBehaviour:
   initialPanel: {fileID: 0}
   blocker: {fileID: 128413447}
   blockerButton: {fileID: 128413449}
+  confirmationPopup: {fileID: 1985648973}
   staticCanvas: {fileID: 1335403075}
   dynamicCanvas: {fileID: 93360611}
   popupCanvas: {fileID: 1158108619}
@@ -6962,8 +6962,9 @@ GameObject:
   - component: {fileID: 1985648970}
   - component: {fileID: 1985648972}
   - component: {fileID: 1985648971}
+  - component: {fileID: 1985648973}
   m_Layer: 5
-  m_Name: DeletePlantConfirmation
+  m_Name: ConfirmationPopup
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7029,6 +7030,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1985648969}
   m_CullTransparentMesh: 1
+--- !u!114 &1985648973
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1985648969}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8b7b677510d6a8b44985df4f7c20f45c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ConfirmationPopup
+  closeButton: {fileID: 0}
+  messageText: {fileID: 331573343}
+  confirmButton: {fileID: 1750015382}
+  cancelButton: {fileID: 2101544949}
 --- !u!1 &2015088731
 GameObject:
   m_ObjectHideFlags: 0
@@ -7086,7 +7103,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "C\xF3"
+  m_text: "X\xE1c nh\u1EADn\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: b72eed0f1b31ad647b0f2dceefd21e9c, type: 2}
   m_sharedMaterial: {fileID: -6846898887603250308, guid: b72eed0f1b31ad647b0f2dceefd21e9c, type: 2}
@@ -7113,8 +7130,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 40
-  m_fontSizeBase: 40
+  m_fontSize: 35
+  m_fontSizeBase: 35
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -7239,7 +7256,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 37bea429e50a2be41b20fac4a10add16, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameClock
-  timeScale: 1
+  timeScale: 10
   getUpTime: 300
   isPaused: 0
 --- !u!4 &2044370853
