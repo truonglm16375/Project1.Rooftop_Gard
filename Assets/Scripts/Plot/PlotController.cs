@@ -6,7 +6,7 @@ public class PlotController : MonoBehaviour, IPointerClickHandler
 {
     [Header("UI Reference")]
     [SerializeField] private GameObject actionMenu; 
-  
+    [SerializeField] private GameObject watering; 
 
     [Header("Plant Settings")]
     [SerializeField] public GameObject plant; // Object đại diện cho Plant
@@ -52,24 +52,53 @@ public class PlotController : MonoBehaviour, IPointerClickHandler
             actionMenu.SetActive(false);
     }
 
-    // ======= Xử lý gieo hạt giống vào ô đất =========
-    public void GieoHat(SeedData data)
+    // ==========================================
+    // CÁC HÀM KIỂM TRA ĐIỀU KIỆN (VALIDATION)
+    // ==========================================
+    public bool CanPlant()
     {
-        if (!Inventory.Instance.SubstractItem(data, 1)) return;
-        if (!plant.activeSelf) plant.SetActive(true);
-        plantController.Plant(data.plantData);
-        DisableActionMenu();
+        return !isPlanted;
+    }
+    public bool CanWater()
+    {
+        return isPlanted && currentState != PlantState.Mature;
+    }
+    public bool CanHarvest()
+    {
+        return isPlanted && currentState == PlantState.Mature;
     }
 
-    public void ThuHoach()
+    // ==========================================
+    // ===== Xử lý sự kiện nút Action Menu ======
+    // ==========================================
+    public void OnGieoHatButton()
+    {
+        UIManager.Instance.OpenSeedMenu((selectedSeed) =>
+        {
+            if (selectedSeed == null) return;
+            if (InventoryManager.Instance.SubstractItem(selectedSeed, 1))
+            {
+                if (!plant.activeSelf) plant.SetActive(true);
+                plantController.Plant(selectedSeed.plantData);
+            }
+        });
+        DisableActionMenu();
+    }
+  
+    public void OnThuHoachButton()
     {
         plantController.Harvest();
         DisableActionMenu();
     }
-
+    public void OnTuoiNuocButton()
+    {
+        // plantController.WaterPlant();
+        DisableActionMenu();
+    }
     public void DonDep()
     {
         plantController.ClearPlant();
         DisableActionMenu();
     }
+    // =======  =========
 }
