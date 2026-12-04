@@ -19,7 +19,7 @@ public class PlotManager : MonoBehaviour
                 _instance = FindFirstObjectByType<PlotManager>();
             }
             return _instance;
-        }
+        } 
     }
 
     private void OnEnable() {}

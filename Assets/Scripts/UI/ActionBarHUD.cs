@@ -21,7 +21,8 @@ public class ActionBarHUD : MonoBehaviour
 
     private void OnDisable()
     {
-        PlotManager.Instance.OnClearModeChange += UpdateClearButtonVisual;
+        if (PlotManager.Instance != null)
+            PlotManager.Instance.OnClearModeChange += UpdateClearButtonVisual;
     }
     
     private void UpdateClearButtonVisual(bool isActive)
