@@ -6,7 +6,6 @@ public class PlotController : MonoBehaviour, IPointerClickHandler
 {
     [Header("UI Reference")]
     [SerializeField] private GameObject actionMenu; 
-    [SerializeField] private GameObject watering; 
 
     [Header("Plant Settings")]
     [SerializeField] public GameObject plant; // Object đại diện cho Plant
@@ -41,7 +40,8 @@ public class PlotController : MonoBehaviour, IPointerClickHandler
             return;
         }
         // Ghi nhận ô đất này là ô đất đang được người chơi chọn
-        if (PlotManager.Instance != null) PlotManager.Instance.SelectPlot(this);
+        if (PlotManager.Instance != null) 
+            PlotManager.Instance.SelectPlot(this);
         if (actionMenu != null && !actionMenu.activeSelf) 
             actionMenu.SetActive(true);
     }
@@ -50,6 +50,8 @@ public class PlotController : MonoBehaviour, IPointerClickHandler
     {
         if (actionMenu != null) 
             actionMenu.SetActive(false);
+        if (PlotManager.Instance != null) 
+            PlotManager.Instance.selectedPlot = null;
     }
 
     // ==========================================
@@ -76,7 +78,7 @@ public class PlotController : MonoBehaviour, IPointerClickHandler
         UIManager.Instance.OpenSeedMenu((selectedSeed) =>
         {
             if (selectedSeed == null) return;
-            if (InventoryManager.Instance.SubstractItem(selectedSeed, 1))
+            if (Inventory.Instance.SubstractItem(selectedSeed, 1))
             {
                 if (!plant.activeSelf) plant.SetActive(true);
                 plantController.Plant(selectedSeed.plantData);

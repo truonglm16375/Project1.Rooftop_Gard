@@ -28,7 +28,7 @@ public abstract class BaseUIPanel : MonoBehaviour
     }
 
     public virtual void Show()
-    {
+    {  
         IsOpen = true;
         canvasGroup.alpha = 1f;
         canvasGroup.interactable = true;
@@ -57,8 +57,6 @@ public abstract class BaseUIPanel : MonoBehaviour
     }
 
     public virtual void onCancel() { }
-    protected virtual void BeforeShow() { }
-    protected virtual void BeforeHide() { }
     protected virtual void OnShow() { }
     protected virtual void OnHide() { }
 

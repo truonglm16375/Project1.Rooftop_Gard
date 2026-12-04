@@ -4,7 +4,6 @@ using TMPro; // for TextMeshProUGUI datatype
 using System; // for Action 
 public class SeedButtonUI : MonoBehaviour
 {   
-    private SeedData seedData;
     [SerializeField] private Image iconImg;
     [SerializeField] private TextMeshProUGUI nameText;
     [SerializeField] private Button button;
@@ -13,17 +12,17 @@ public class SeedButtonUI : MonoBehaviour
     {
         
     }
-    public void SetUp(SeedData data)
+    public void SetUp(SeedData data, Action<SeedData> onSeedSelected)
     {
         // Gán giá trị cho thuộc tính của button
         iconImg.sprite = data.itemIcon;
         nameText.text = data.itemName;
-        seedData = data;
 
-        // Khi click sẽ gọi hàm gieo hạt, và đóng seedMenu qua UIManager
         button.onClick.RemoveAllListeners();
-        button.onClick.AddListener(() => PlotManager.Instance.GieoHat(seedData));
-        var seedMenu = GetComponentInParent<SeedMenuUI>();
-        button.onClick.AddListener(() => UIManager.Instance.ClosePanel(seedMenu));
+        button.onClick.AddListener(() =>
+        {
+            UIManager.Instance.CloseTopPanel();
+            onSeedSelected?.Invoke(data);
+        });
     }
 }
