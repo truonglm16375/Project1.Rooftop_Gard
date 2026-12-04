@@ -3,20 +3,26 @@ using System;
 
 public class GameManager : MonoBehaviour
 {
-    public static GameManager Instance { get; private set; }
     public GameState currentState { get; private set; } = GameState.Playing;
 
     public static event Action<GameState> OnGameStateChanged;
-    private void Awake()
+    private static GameManager _instance;
+    public static GameManager Instance
     {
-        if (Instance == null)
+        get
         {
-            Instance = this;
-            DontDestroyOnLoad(gameObject);
+            if (_instance == null)
+            {
+                _instance = FindFirstObjectByType<GameManager>();
+            }
+            return _instance;
         }
-        else
-        {
-            Destroy(gameObject);
-        }
+    }
+
+    public void TogglePause()
+    {
+        if (currentState == GameState.Paused) currentState = GameState.Playing;
+        else currentState = GameState.Paused;
+        OnGameStateChanged?.Invoke(currentState);
     }
 }
