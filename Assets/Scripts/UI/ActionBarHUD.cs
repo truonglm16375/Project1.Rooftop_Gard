@@ -4,12 +4,14 @@ using System;
 
 public class ActionBarHUD : MonoBehaviour
 {
+    [SerializeField] private Button pauseB;
     [Header("Cấu hình Dọn Dẹp")]
     [SerializeField] private Button donDepB;
     [SerializeField] private Sprite normalSprite, activeSprite;
 
     private void Awake() {
         donDepB.onClick.AddListener(() => PlotManager.Instance.ToggleClearMode());
+        pauseB.onClick.AddListener(() => GameManager.Instance.TogglePause());
     }
 
     private void OnEnable()
