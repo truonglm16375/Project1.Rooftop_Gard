@@ -6,7 +6,6 @@ public class PlotActionMenu : MonoBehaviour
 {
     [Header("Tham chiếu cốt lõi")]
     [SerializeField] private PlotController plotController;
-    [SerializeField] private SeedMenuUI seedMenu;
 
     [Header("Các nút chức năng")]
     [SerializeField] private Button gieoHatB;
@@ -34,9 +33,9 @@ public class PlotActionMenu : MonoBehaviour
         }
 
         // Đăng ký sự kiện các nút
-        if (gieoHatB != null) gieoHatB.onClick.AddListener(OnGieoHatB);
-        if (tuoiNuocB != null) tuoiNuocB.onClick.AddListener(OnTuoiNuocB);
-        if (thuHoachB != null) thuHoachB.onClick.AddListener(OnThuHoachB);
+        if (gieoHatB != null) gieoHatB.onClick.AddListener(plotController.OnGieoHatButton);
+        if (tuoiNuocB != null) tuoiNuocB.onClick.AddListener(plotController.OnTuoiNuocButton);
+        if (thuHoachB != null) thuHoachB.onClick.AddListener(plotController.OnThuHoachButton);
 
         // Lắng nghe khi cây đổi trạng thái để cập nhật nút tức thời
         PlantController.OnPlantStateChanged += HandlePlantStateChanged;
@@ -48,9 +47,9 @@ public class PlotActionMenu : MonoBehaviour
     private void OnDisable() 
     {
         // Hủy đăng ký các nút
-        if (gieoHatB != null) gieoHatB.onClick.RemoveListener(OnGieoHatB);
-        if (tuoiNuocB != null) tuoiNuocB.onClick.RemoveListener(OnTuoiNuocB);
-        if (thuHoachB != null) thuHoachB.onClick.RemoveListener(OnThuHoachB);
+        gieoHatB?.onClick.RemoveListener(plotController.OnGieoHatButton);
+        tuoiNuocB?.onClick.RemoveListener(plotController.OnTuoiNuocButton);
+        thuHoachB?.onClick.RemoveListener(plotController.OnThuHoachButton);
 
         PlantController.OnPlantStateChanged -= HandlePlantStateChanged;
     }
@@ -61,60 +60,21 @@ public class PlotActionMenu : MonoBehaviour
     }
 
     // ==========================================
-    // CÁC HÀM KIỂM TRA ĐIỀU KIỆN (VALIDATION)
-    // ==========================================
-    public bool CanPlant()
-    {
-        return plotController != null && !plotController.isPlanted;
-    }
-    public bool CanWater()
-    {
-        return plotController != null && plotController.isPlanted;
-    }
-    public bool CanHarvest()
-    {
-        return plotController != null && plotController.isPlanted && plotController.currentState == PlantState.Mature;
-    }
-
-    // ==========================================
     // QUẢN LÝ TRẠNG THÁI BUTTON (INTERACTABLE)
     // ==========================================
     public void UpdateButtonStates()
     {
-        SetButtonState(gieoHatB, CanPlant());
-        SetButtonState(tuoiNuocB, CanWater());
-        SetButtonState(thuHoachB, CanHarvest());
+        if (plotController != null) {
+            SetButtonState(gieoHatB, plotController.CanPlant());
+            SetButtonState(tuoiNuocB, plotController.CanWater());
+            SetButtonState(thuHoachB, plotController.CanHarvest());
+        }
     }
-
+    // Ẩn các nút, không cần check khả thi khi ấn 
     private void SetButtonState(Button btn, bool isAllowed)
     {
         if (btn == null) return;
         if (hideDisabledButtons) btn.gameObject.SetActive(isAllowed);
         else btn.interactable = isAllowed;
-    }
-
-    // ==========================================
-    // SỰ KIỆN CLICK VỚI RETURN SỚM (GUARD CLAUSES)
-    // ==========================================
-
-    public void OnGieoHatB()
-    {
-        UIManager.Instance.OpenPanel(seedMenu, true);
-        plotController.DisableActionMenu();
-    }
-
-    public void OnTuoiNuocB()
-    {
-        Debug.Log("Đã bấm nút Tưới nước!");
-        // TODO: Triển khai logic tưới nước sau này ở đây
-    
-        plotController.DisableActionMenu();
-    }
-
-    public void OnThuHoachB()
-    {
-        Debug.Log("Đã bấm nút Thu hoạch!");
-        plotController.ThuHoach();
-        plotController.DisableActionMenu();
     }
 }

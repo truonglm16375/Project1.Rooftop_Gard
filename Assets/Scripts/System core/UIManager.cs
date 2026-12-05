@@ -10,12 +10,11 @@ public class UIManager : MonoBehaviour
     [Header("Optional: Panel mở sẵn khi vào game")]
     [SerializeField] private BaseUIPanel initialPanel;
 
-    [Header("Background blocker")]
+    [Header("Important Reference")]
     [SerializeField] private GameObject blocker;
     [SerializeField] private Button blockerButton;
-
-    [Header("Confirmation popup")]
     [SerializeField] private ConfirmationPopup confirmationPopup;
+    [SerializeField] private SeedMenuUI seedMenu;
 
     [Header("Main canvas")]
     [SerializeField] private GameObject staticCanvas;
@@ -120,10 +119,19 @@ public class UIManager : MonoBehaviour
         blocker.transform.SetSiblingIndex(targetIndex - 1);
     }
 
+    // ====================================
+    // Xử lí Important Reference
+    // ====================================
     public void ShowConfirmation(string message, Action onConfirm, Action onCancel = null)
     {
         confirmationPopup.Setup(message, onConfirm, onCancel);
         OpenPanel(confirmationPopup);
+    }
+
+    public void OpenSeedMenu(Action<SeedData> OnSeedSelected)
+    {
+        seedMenu.Setup(OnSeedSelected);
+        OpenPanel(seedMenu);
     }
 
     public void CloseAll()

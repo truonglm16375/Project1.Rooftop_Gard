@@ -6,7 +6,6 @@ public class PlotController : MonoBehaviour, IPointerClickHandler
 {
     [Header("UI Reference")]
     [SerializeField] private GameObject actionMenu; 
-  
 
     [Header("Plant Settings")]
     [SerializeField] public GameObject plant; // Object đại diện cho Plant
@@ -16,7 +15,7 @@ public class PlotController : MonoBehaviour, IPointerClickHandler
     public bool isPlanted => plantController != null && plantController.isPlanted;
     public PlantData plantedPlant => plantController != null ? plantController.CurrentPlantData : null;
     public PlantState currentState => plantController != null ? plantController.currentState : PlantState.Seed;
-
+    public bool isWatered = false;
     private void Awake()
     {
 
@@ -41,7 +40,8 @@ public class PlotController : MonoBehaviour, IPointerClickHandler
             return;
         }
         // Ghi nhận ô đất này là ô đất đang được người chơi chọn
-        if (PlotManager.Instance != null) PlotManager.Instance.SelectPlot(this);
+        if (PlotManager.Instance != null) 
+            PlotManager.Instance.SelectPlot(this);
         if (actionMenu != null && !actionMenu.activeSelf) 
             actionMenu.SetActive(true);
     }
@@ -50,26 +50,61 @@ public class PlotController : MonoBehaviour, IPointerClickHandler
     {
         if (actionMenu != null) 
             actionMenu.SetActive(false);
+        if (PlotManager.Instance != null) 
+            PlotManager.Instance.selectedPlot = null;
     }
 
-    // ======= Xử lý gieo hạt giống vào ô đất =========
-    public void GieoHat(SeedData data)
+    // ==========================================
+    // CÁC HÀM KIỂM TRA ĐIỀU KIỆN (VALIDATION)
+    // ==========================================
+    public bool CanPlant()
     {
-        if (!Inventory.Instance.SubstractItem(data, 1)) return;
-        if (!plant.activeSelf) plant.SetActive(true);
-        plantController.Plant(data.plantData);
+        return !isPlanted;
+    }
+    public bool CanWater()
+    {
+        return isPlanted && currentState != PlantState.Mature;
+    }
+    public bool CanHarvest()
+    {
+        return isPlanted && currentState == PlantState.Mature;
+    }
+
+    // ==========================================
+    // ===== Xử lý sự kiện nút Action Menu ======
+    // ==========================================
+    public void OnGieoHatButton()
+    {
+        UIManager.Instance.OpenSeedMenu((selectedSeed) =>
+        {
+            if (selectedSeed == null) return;
+            if (Inventory.Instance.SubstractItem(selectedSeed, 1))
+            {
+                if (!plant.activeSelf) plant.SetActive(true);
+                plantController.Plant(selectedSeed.plantData);
+            }
+        });
         DisableActionMenu();
     }
-
-    public void ThuHoach()
+  
+    public void OnThuHoachButton()
     {
         plantController.Harvest();
         DisableActionMenu();
     }
-
+    public void OnTuoiNuocButton()
+    {
+        isWatered = true;
+        DisableActionMenu();
+    }
     public void DonDep()
     {
         plantController.ClearPlant();
         DisableActionMenu();
+    }
+    // =======  =========
+    public void ConsumeWater()
+    {
+        isWatered = false;
     }
 }

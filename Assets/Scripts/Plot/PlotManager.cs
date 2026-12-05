@@ -3,7 +3,7 @@ using UnityEngine.UI;
 using System;
 public class PlotManager : MonoBehaviour
 {
-    private PlotController selectedPlot;
+    public PlotController selectedPlot;
     
     [Header("Cấu hình Dọn Dẹp")]
     public bool isClearMode = false;
@@ -19,7 +19,7 @@ public class PlotManager : MonoBehaviour
                 _instance = FindFirstObjectByType<PlotManager>();
             }
             return _instance;
-        }
+        } 
     }
 
     private void OnEnable() {}
@@ -35,16 +35,7 @@ public class PlotManager : MonoBehaviour
     
     public void SelectPlot(PlotController plot)
     {
+        if (selectedPlot != null) selectedPlot.DisableActionMenu(); 
         selectedPlot = plot;
-        selectedPlot.DisableActionMenu();
     }
-
-    // GieoHat cần qua trung gian SeedMenu nên yêu cầu PlotManager quản lý SelectedPlot
-    // ThuHoach gọi trực tiếp PlotController
-    public void GieoHat(SeedData data)
-    {
-        selectedPlot.GieoHat(data);
-        selectedPlot = null; 
-    }
-
 }

@@ -12,7 +12,7 @@ public class SeedMenuUI : BaseUIPanel
     {
 
     }
-    protected override void OnShow()
+    public void Setup(Action<SeedData> onSeedSelected)
     {
         // Xoa button cu va Instantiate button moi
         foreach (Transform child in buttonContainer) Destroy(child.gameObject);
@@ -21,7 +21,7 @@ public class SeedMenuUI : BaseUIPanel
         {
             GameObject newBtn = Instantiate(buttonPrefab, buttonContainer);
             if (seed.data is SeedData seedData)
-                newBtn.GetComponent<SeedButtonUI>().SetUp(seedData);
+                newBtn.GetComponent<SeedButtonUI>().SetUp(seedData, onSeedSelected);
         }
     }
 

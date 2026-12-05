@@ -17,12 +17,13 @@ public enum PlantState
 
 public class PlantController : MonoBehaviour 
 {
-    [Header("Dữ liệu cây trồng")]
-    [SerializeField] private PlantData plantData;
+    [Header("Reference")]
     [SerializeField] private SpriteRenderer spriteRenderer;
-
+    [SerializeField] private PlotController plotController;
     // Trạng thái cây
-    public PlantState currentState { get; private set; } = PlantState.Seed;
+    private PlantData plantData;
+    public PlantStateData currentStateData { get; private set; }
+    public PlantState currentState { get; private set; }
     public int hoursDelta { get; private set; } = 0;
     public int hoursNeededForNextState { get; private set; } = 0;
     public bool isPlanted => plantData != null;
@@ -58,51 +59,16 @@ public class PlantController : MonoBehaviour
         GameClock.OnHourPassed -= HandleHourPassed;
     }
 
-    // Bắt đầu gieo hạt giống
-    public void Plant(PlantData data)
-    {
-        if (data == null) return;
-
-        plantData = data;
-        hoursDelta = 0;
-        ChangePlantState(PlantState.Seed);
-    }
-
-    public void Harvest()
-    {
-        if (currentState != PlantState.Mature) return;
-        Inventory.Instance.AddItem(plantData.plantProduct, UnityEngine.Random.Range(plantData.minYield, plantData.maxYield));
-        if (plantData.canRegrow)
-        {
-            ChangePlantState(PlantState.Growing3);
-        }
-        else
-        {
-            ClearPlant();
-        }
-    }
-
-    // Xóa cây (khi dọn ô đất hoặc reset)
-    public void ClearPlant()
-    {
-        plantData = null;
-        hoursDelta = 0;
-        hoursNeededForNextState = 0;
-        if (spriteRenderer != null)
-        {
-            spriteRenderer.sprite = null;
-        }
-        gameObject.SetActive(false);
-    }
-    
-    // Xử lí OnHourPassed do GameClock invoke
+    //===================================
+    // Xử lí Event
+    //===================================
     private void HandleHourPassed(int hoursPassed)
     {
         if (!isPlanted) return;
+        if (currentStateData.needWater && !plotController.isWatered) return;
         Grow(hoursPassed);
     }
 
-    // Logic tăng trưởng
     public void Grow(int hours = 1)
     {
         if (!isPlanted) return;
@@ -114,7 +80,9 @@ public class PlantController : MonoBehaviour
         while (hoursNeededForNextState > 0 && hoursDelta >= hoursNeededForNextState)
         {
             hoursDelta -= hoursNeededForNextState;
-            if (currentState < PlantState.Mature) ChangePlantState(currentState + 1);
+            if (currentState < PlantState.Mature) {
+                ChangePlantState(currentState + 1);
+            }
             else {
                 hoursDelta = 0;
                 break;
@@ -122,13 +90,54 @@ public class PlantController : MonoBehaviour
         }
     }
 
-    // Chuyển đổi trạng thái cây và cập nhật Sprite
     public void ChangePlantState(PlantState newState)
     {
-        currentState = newState;
+        if(currentStateData.needWater) plotController.ConsumeWater();
+
+        currentStateData = plantData.GetPlantStateData(newState);
+        currentState = currentStateData.state;
         OnPlantStateChanged?.Invoke(currentState);
 
-        spriteRenderer.sprite = plantData.GetSpriteforState(currentState);
-        hoursNeededForNextState = plantData.GetTimeNeeded(currentState);
+        spriteRenderer.sprite = currentStateData.sprite;
+        hoursNeededForNextState = currentStateData.timeNeeded;
+    }
+
+    //===================================
+    //===== Xử lí Action ================
+    //===================================
+    public void Plant(PlantData data)
+    {
+        if (data == null) return;
+
+        plantData = data;
+        hoursDelta = 0;
+        ChangePlantState(PlantState.Seed);
+    }
+    public void Harvest()
+    {
+        if (currentStateData.state != PlantState.Mature) return;
+        Inventory.Instance.AddItem(
+            plantData.plantProduct, 
+            UnityEngine.Random.Range(plantData.minYield, plantData.maxYield)
+        );
+        if (plantData.canRegrow)
+        {
+            ChangePlantState(PlantState.Growing3);
+        }
+        else
+        {
+            ClearPlant();
+        }
+    }
+    public void ClearPlant()
+    {
+        plantData = null;
+        hoursDelta = 0;
+        hoursNeededForNextState = 0;
+        if (spriteRenderer != null)
+        {
+            spriteRenderer.sprite = null;
+        }
+        gameObject.SetActive(false);
     }
 }
