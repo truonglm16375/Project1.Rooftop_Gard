@@ -78,7 +78,7 @@ public class PlotController : MonoBehaviour, IPointerClickHandler
         UIManager.Instance.OpenSeedMenu((selectedSeed) =>
         {
             if (selectedSeed == null) return;
-            if (Inventory.Instance.SubstractItem(selectedSeed, 1))
+            if (InventoryManager.Instance.SubstractItem(selectedSeed, 1))
             {
                 if (!plant.activeSelf) plant.SetActive(true);
                 plantController.Plant(selectedSeed.plantData);

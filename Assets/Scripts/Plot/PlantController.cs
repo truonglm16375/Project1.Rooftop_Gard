@@ -116,7 +116,7 @@ public class PlantController : MonoBehaviour
     public void Harvest()
     {
         if (currentStateData.state != PlantState.Mature) return;
-        Inventory.Instance.AddItem(
+        InventoryManager.Instance.AddItem(
             plantData.plantProduct, 
             UnityEngine.Random.Range(plantData.minYield, plantData.maxYield)
         );
