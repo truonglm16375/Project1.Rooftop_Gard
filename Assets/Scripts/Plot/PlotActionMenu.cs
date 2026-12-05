@@ -47,9 +47,9 @@ public class PlotActionMenu : MonoBehaviour
     private void OnDisable() 
     {
         // Hủy đăng ký các nút
-        if (gieoHatB != null) gieoHatB.onClick.RemoveListener(plotController.OnGieoHatButton);
-        if (tuoiNuocB != null) tuoiNuocB.onClick.RemoveListener(plotController.OnTuoiNuocButton);
-        if (thuHoachB != null) thuHoachB.onClick.RemoveListener(plotController.OnThuHoachButton);
+        gieoHatB?.onClick.RemoveListener(plotController.OnGieoHatButton);
+        tuoiNuocB?.onClick.RemoveListener(plotController.OnTuoiNuocButton);
+        thuHoachB?.onClick.RemoveListener(plotController.OnThuHoachButton);
 
         PlantController.OnPlantStateChanged -= HandlePlantStateChanged;
     }

@@ -8,6 +8,7 @@ public struct PlantStateData
     public PlantState state;
     public Sprite sprite;
     public int timeNeeded; // Tính theo giờ (hours)
+    public bool needWater;
 }
 
 [CreateAssetMenu(fileName = "NewPlantData", menuName = "Game Data/Plant Data")]
@@ -44,6 +45,16 @@ public class PlantData : ScriptableObject
             if (item.state == target) return item.timeNeeded;
         }
         return -1;
+    }
+
+    public PlantStateData GetPlantStateData(PlantState target)
+    {
+        if (stateData == null) return default;
+        foreach (var item in stateData)
+        {
+            if (item.state == target) return item;
+        }
+        return default;
     }
     
     /* For future development

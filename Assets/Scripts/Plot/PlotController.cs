@@ -15,7 +15,7 @@ public class PlotController : MonoBehaviour, IPointerClickHandler
     public bool isPlanted => plantController != null && plantController.isPlanted;
     public PlantData plantedPlant => plantController != null ? plantController.CurrentPlantData : null;
     public PlantState currentState => plantController != null ? plantController.currentState : PlantState.Seed;
-
+    public bool isWatered = false;
     private void Awake()
     {
 
@@ -94,7 +94,7 @@ public class PlotController : MonoBehaviour, IPointerClickHandler
     }
     public void OnTuoiNuocButton()
     {
-        // plantController.WaterPlant();
+        isWatered = true;
         DisableActionMenu();
     }
     public void DonDep()
@@ -103,4 +103,8 @@ public class PlotController : MonoBehaviour, IPointerClickHandler
         DisableActionMenu();
     }
     // =======  =========
+    public void ConsumeWater()
+    {
+        isWatered = false;
+    }
 }
