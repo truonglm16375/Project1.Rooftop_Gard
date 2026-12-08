@@ -4,51 +4,54 @@ using System;
 using UnityEngine.UI;
 using UnityEngine.InputSystem;
 
+
 public class UIManager : MonoBehaviour
 {
-
-    [Header("Optional: Panel mở sẵn khi vào game")]
-    [SerializeField] private BaseUIPanel initialPanel;
-
     [Header("Important Reference")]
     [SerializeField] private GameObject blocker;
     [SerializeField] private Button blockerButton;
     [SerializeField] private ConfirmationPopup confirmationPopup;
     [SerializeField] private SeedMenuUI seedMenu;
+    [SerializeField] private InventoryUI inventory;
 
-    [Header("Main canvas")]
-    [SerializeField] private GameObject staticCanvas;
-    [SerializeField] private GameObject dynamicCanvas;
-    [SerializeField] private GameObject popupCanvas;
-
-    private readonly Stack<BaseUIPanel> panelStack = new Stack<BaseUIPanel>();
-
+    private Dictionary<Type, BaseUIPanel> panelLookup = new Dictionary<Type, BaseUIPanel>();
+    private Stack<BaseUIPanel> panelStack = new Stack<BaseUIPanel>();
     
     private UIManager() {}
     public static UIManager Instance { get; private set; }
 
-    void Awake()
+    private void Awake()
     {
-        if (Instance != null && Instance != this)
-        {
-            Destroy(gameObject);
-            return;
-        }
+        if (Instance != null && Instance != this) { Destroy(gameObject); return; }
         Instance = this;
-        DontDestroyOnLoad(gameObject);
+
+        foreach (Canvas canvas in GetComponentsInChildren<Canvas>(true))
+        {
+            canvas.gameObject.SetActive(true);
+        }
+        
+        BaseUIPanel[] panels = GetComponentsInChildren<BaseUIPanel>(true);
+        foreach (var panel in panels)
+        {
+            panelLookup[panel.GetType()] = panel;
+            panel.gameObject.SetActive(true);
+            panel.OnInit();
+            try {
+                panel.Hide();
+            } catch (Exception ex)
+            {
+                Debug.LogError($"Không thể hide panel [{panel.name}] (Type: {panel.GetType().Name}). Lỗi: {ex}", panel);
+            }
+        }
     }
 
     private void Start()
     {
-        if (initialPanel != null) OpenPanel(initialPanel);
         blocker.SetActive(false);
         blockerButton.onClick.AddListener(() => {
             panelStack.Peek().onCancel();
             CloseTopPanel();
         });
-        staticCanvas.SetActive(true);
-        dynamicCanvas.SetActive(true);
-        popupCanvas.SetActive(true);
     }
 
     private void Update()
@@ -60,25 +63,41 @@ public class UIManager : MonoBehaviour
         }
     }
 
-    public void OpenPanel(BaseUIPanel panel, bool hidePrevious = false)
+    ///
+    public void OpenPanel<T>(Action<T> onSetup = null) where T : BaseUIPanel
     {
-        if (panel == null || panel.IsOpen) return;
-        if (hidePrevious && panelStack.Count > 0) {
+        if (!panelLookup.TryGetValue(typeof(T), out BaseUIPanel panel))
+        {
+            Debug.LogError($"Không tìm thấy panel {typeof(T).Name} bên dưới UIManager!");
+            return;
+        }
+        if (panel.IsOpen) return;
+
+        if (!panel.IsPopup && panelStack.Count > 0) {
             BaseUIPanel topPanel = panelStack.Pop();
             topPanel.Hide();
         }
-        panel.Show();
-        panelStack.Push(panel);
+
+        onSetup?.Invoke((T)panel); // onSetup format: panel => panel.setup()
+        PushAndShow(panel);        
     }
 
+    /// Bỏ topP khỏi stack và ẩn đi, 
     public void CloseTopPanel()
     {
         if (panelStack.Count == 0) return;
         BaseUIPanel topPanel = panelStack.Pop();
         topPanel.Hide();
-        if (panelStack.Count > 0 && !panelStack.Peek().IsOpen)
+        if (panelStack.Count > 0)
         {
-            panelStack.Peek().Show();
+            topPanel = panelStack.Peek();
+            UpdateBlockerBehind(topPanel);
+            if (!topPanel.IsOpen) topPanel.Show();
+        } 
+        else
+        {
+            //disable blocker 
+            blocker.SetActive(false);
         }
     }
 
@@ -100,13 +119,17 @@ public class UIManager : MonoBehaviour
         }
 
         if (panelStack.Count > 0)
-        {
             UpdateBlockerBehind(panelStack.Peek());
-        }
         else
-        {
             blocker.SetActive(false);
-        }
+
+    }
+
+    private void PushAndShow(BaseUIPanel panel)
+    {
+        UpdateBlockerBehind(panel);
+        panelStack.Push(panel);
+        panel.Show();
     }
 
     private void UpdateBlockerBehind(BaseUIPanel targetPanel)
@@ -117,21 +140,6 @@ public class UIManager : MonoBehaviour
         // Bước 2: Đặt Blocker nằm ngay trước panel mục tiêu 1 bậc
         int targetIndex = targetPanel.transform.GetSiblingIndex();
         blocker.transform.SetSiblingIndex(targetIndex - 1);
-    }
-
-    // ====================================
-    // Xử lí Important Reference
-    // ====================================
-    public void ShowConfirmation(string message, Action onConfirm, Action onCancel = null)
-    {
-        confirmationPopup.Setup(message, onConfirm, onCancel);
-        OpenPanel(confirmationPopup);
-    }
-
-    public void OpenSeedMenu(Action<SeedData> OnSeedSelected)
-    {
-        seedMenu.Setup(OnSeedSelected);
-        OpenPanel(seedMenu);
     }
 
     public void CloseAll()

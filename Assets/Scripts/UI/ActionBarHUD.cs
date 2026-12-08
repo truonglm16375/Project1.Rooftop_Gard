@@ -4,6 +4,9 @@ using System;
 
 public class ActionBarHUD : MonoBehaviour
 {
+    [Header("Cấu hình Kho đồ")]
+    [SerializeField] private Button inventoryB;
+    [Header("Cấu hình Tạm dừng")]
     [SerializeField] private Button pauseB;
     [Header("Cấu hình Dọn Dẹp")]
     [SerializeField] private Button donDepB;
@@ -12,6 +15,7 @@ public class ActionBarHUD : MonoBehaviour
     private void Awake() {
         donDepB.onClick.AddListener(() => PlotManager.Instance.ToggleClearMode());
         pauseB.onClick.AddListener(() => GameManager.Instance.TogglePause());
+        inventoryB.onClick.AddListener(() => UIManager.Instance.OpenPanel<InventoryUI>());
     }
 
     private void OnEnable()

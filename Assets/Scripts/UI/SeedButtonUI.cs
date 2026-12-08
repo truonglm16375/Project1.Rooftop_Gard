@@ -21,7 +21,8 @@ public class SeedButtonUI : MonoBehaviour
         button.onClick.RemoveAllListeners();
         button.onClick.AddListener(() =>
         {
-            UIManager.Instance.CloseTopPanel();
+            SeedMenuUI seedMenu = GetComponentInParent<SeedMenuUI>();
+            UIManager.Instance.ClosePanel(seedMenu);
             onSeedSelected?.Invoke(data);
         });
     }

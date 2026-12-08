@@ -7,8 +7,8 @@ public sealed class InventoryManager : MonoBehaviour
     public static InventoryManager Instance { get; private set; }
     public static event Action OnInventoryChanged;
 
-    [SerializeField] private Inventory playerInventory = new Inventory();
-    public Inventory PlayerInventory => playerInventory;
+    [SerializeField] private Inventory _playerInventory = new Inventory();
+    public Inventory PlayerInventory => _playerInventory;
 
     // ======= Hàm test ================================
     [Header("Test Inspector")]
@@ -32,13 +32,13 @@ public sealed class InventoryManager : MonoBehaviour
         }
         Instance = this;
 
-        BindInventoryEvents(playerInventory);
+        BindInventoryEvents(_playerInventory);
     }
 
     private void OnDestroy()
     {
-        if (playerInventory != null)
-            playerInventory.OnInventoryChanged -= HandleInventoryChanged;
+        if (_playerInventory != null)
+            _playerInventory.OnInventoryChanged -= HandleInventoryChanged;
     }
 
     private void BindInventoryEvents(Inventory target)
@@ -54,19 +54,19 @@ public sealed class InventoryManager : MonoBehaviour
     }
 
     // Các hàm bọc tiện ích để bên ngoài gọi gọn qua InventoryManager
-    public IReadOnlyList<ItemStack> GetAllItems() => playerInventory.Slots;
-    public List<ItemStack> GetItemsByType<T>() where T : ItemData => playerInventory.GetItemsByType<T>();
-    public void AddItem(ItemData item, int amount) => playerInventory.AddItem(item, amount);
-    public bool SubtractItem(ItemData item, int amount) => playerInventory.SubtractItem(item, amount);
+    public IReadOnlyList<ItemStack> GetAllItems() => _playerInventory.Slots;
+    public List<ItemStack> GetItemsByType<T>() where T : ItemData => _playerInventory.GetItemsByType<T>();
+    public void AddItem(ItemData item, int amount) => _playerInventory.AddItem(item, amount);
+    public bool SubtractItem(ItemData item, int amount) => _playerInventory.SubtractItem(item, amount);
 
     // Dùng cho tính năng Load game sau này
     public void LoadInventory(Inventory loadedInventory)
     {
-        if (playerInventory != null)
-            playerInventory.OnInventoryChanged -= HandleInventoryChanged;
+        if (_playerInventory != null)
+            _playerInventory.OnInventoryChanged -= HandleInventoryChanged;
 
-        playerInventory = loadedInventory ?? new Inventory();
-        BindInventoryEvents(playerInventory);
+        _playerInventory = loadedInventory ?? new Inventory();
+        BindInventoryEvents(_playerInventory);
         OnInventoryChanged?.Invoke();
     }
 }
