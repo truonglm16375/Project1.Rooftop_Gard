@@ -1,0 +1,715 @@
+fileFormatVersion: 2
+guid: 537d0ff84f7b65849bb034e46f2a1dda
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8203933117395149183
+    second: heart_and_coin_1000__0
+  - first:
+      213: -4022681646280877504
+    second: heart_and_coin_1000__1
+  - first:
+      213: -7627727973751572432
+    second: heart_and_coin_1000__2
+  - first:
+      213: 649839340158406678
+    second: heart_and_coin_1000__3
+  - first:
+      213: -1024043390594925299
+    second: heart_and_coin_1000__4
+  - first:
+      213: -2877342105226512928
+    second: heart_and_coin_1000__5
+  - first:
+      213: -4199894492501085193
+    second: heart_and_coin_1000__6
+  - first:
+      213: 7803909862129997145
+    second: heart_and_coin_1000__7
+  - first:
+      213: 6485467895586075693
+    second: heart_and_coin_1000__8
+  - first:
+      213: -6641804695757580490
+    second: heart_and_coin_1000__9
+  - first:
+      213: 4361839135022902440
+    second: heart_and_coin_1000__10
+  - first:
+      213: -3382879417093480717
+    second: heart_and_coin_1000__11
+  - first:
+      213: -5584352336156747605
+    second: heart_and_coin_1000__12
+  - first:
+      213: 8622768421001747266
+    second: heart_and_coin_1000__13
+  - first:
+      213: 6136210660327673417
+    second: heart_and_coin_1000__14
+  - first:
+      213: 1198991633153027765
+    second: heart_and_coin_1000__15
+  - first:
+      213: -6950280538589282654
+    second: heart_and_coin_1000__16
+  - first:
+      213: -2931679857210324288
+    second: heart_and_coin_1000__17
+  - first:
+      213: -3955611035763241557
+    second: heart_and_coin_1000__18
+  - first:
+      213: -1552465675255667863
+    second: heart_and_coin_1000__19
+  - first:
+      213: -6417521565926561001
+    second: heart_and_coin_1000__20
+  - first:
+      213: -628435870015235533
+    second: heart_and_coin_1000__21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: heart_and_coin_1000__0
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 649
+        width: 122
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f71a66734b93ad170800000000000000
+      internalID: 8203933117395149183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart_and_coin_1000__1
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 649
+        width: 122
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04ad1f41b509c28c0800000000000000
+      internalID: -4022681646280877504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart_and_coin_1000__2
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 649
+        width: 122
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0383a3142ddd42690800000000000000
+      internalID: -7627727973751572432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart_and_coin_1000__3
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 659
+        width: 102
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6105737df61b40900800000000000000
+      internalID: 649839340158406678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart_and_coin_1000__4
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 659
+        width: 92
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0db00d36fdd9c1f0800000000000000
+      internalID: -1024043390594925299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart_and_coin_1000__5
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 659
+        width: 72
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e5f2b0a990a118d0800000000000000
+      internalID: -2877342105226512928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart_and_coin_1000__6
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 659
+        width: 42
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f37a58063af6b5c0800000000000000
+      internalID: -4199894492501085193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart_and_coin_1000__7
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 659
+        width: 72
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9551d673cae0d4c60800000000000000
+      internalID: 7803909862129997145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart_and_coin_1000__8
+      rect:
+        serializedVersion: 2
+        x: 1479
+        y: 659
+        width: 92
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d24bb9680b2010a50800000000000000
+      internalID: 6485467895586075693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart_and_coin_1000__9
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 489
+        width: 122
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63719d9a1d193d3a0800000000000000
+      internalID: -6641804695757580490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart_and_coin_1000__10
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 489
+        width: 122
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8acef62559d588c30800000000000000
+      internalID: 4361839135022902440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart_and_coin_1000__11
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 489
+        width: 122
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fe992ae7199d01d0800000000000000
+      internalID: -3382879417093480717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart_and_coin_1000__12
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 489
+        width: 122
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba811ce23256082b0800000000000000
+      internalID: -5584352336156747605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart_and_coin_1000__13
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 499
+        width: 82
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24bd34a813a3aa770800000000000000
+      internalID: 8622768421001747266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart_and_coin_1000__14
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 509
+        width: 62
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94ecbc3a513382550800000000000000
+      internalID: 6136210660327673417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart_and_coin_1000__15
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 479
+        width: 142
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5be60cea98ca3a010800000000000000
+      internalID: 1198991633153027765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart_and_coin_1000__16
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 329
+        width: 122
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ae3310aca4ab8f90800000000000000
+      internalID: -6950280538589282654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart_and_coin_1000__17
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 329
+        width: 122
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ca8fcbd3b49057d0800000000000000
+      internalID: -2931679857210324288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart_and_coin_1000__18
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 329
+        width: 122
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bad87bf78b8da19c0800000000000000
+      internalID: -3955611035763241557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart_and_coin_1000__19
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 169
+        width: 122
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 963266491b8847ae0800000000000000
+      internalID: -1552465675255667863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart_and_coin_1000__20
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 169
+        width: 122
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71be984232260f6a0800000000000000
+      internalID: -6417521565926561001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart_and_coin_1000__21
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 169
+        width: 122
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33ad0a3e7e85747f0800000000000000
+      internalID: -628435870015235533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      heart_and_coin_1000__0: 8203933117395149183
+      heart_and_coin_1000__1: -4022681646280877504
+      heart_and_coin_1000__10: 4361839135022902440
+      heart_and_coin_1000__11: -3382879417093480717
+      heart_and_coin_1000__12: -5584352336156747605
+      heart_and_coin_1000__13: 8622768421001747266
+      heart_and_coin_1000__14: 6136210660327673417
+      heart_and_coin_1000__15: 1198991633153027765
+      heart_and_coin_1000__16: -6950280538589282654
+      heart_and_coin_1000__17: -2931679857210324288
+      heart_and_coin_1000__18: -3955611035763241557
+      heart_and_coin_1000__19: -1552465675255667863
+      heart_and_coin_1000__2: -7627727973751572432
+      heart_and_coin_1000__20: -6417521565926561001
+      heart_and_coin_1000__21: -628435870015235533
+      heart_and_coin_1000__3: 649839340158406678
+      heart_and_coin_1000__4: -1024043390594925299
+      heart_and_coin_1000__5: -2877342105226512928
+      heart_and_coin_1000__6: -4199894492501085193
+      heart_and_coin_1000__7: 7803909862129997145
+      heart_and_coin_1000__8: 6485467895586075693
+      heart_and_coin_1000__9: -6641804695757580490
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

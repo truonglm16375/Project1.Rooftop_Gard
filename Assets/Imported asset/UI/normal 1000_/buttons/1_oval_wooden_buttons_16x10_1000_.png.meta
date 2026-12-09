@@ -1,0 +1,663 @@
+fileFormatVersion: 2
+guid: 1f760ed4e14e9f44891814a245d63c7c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1917073480523827652
+    second: 1_oval_wooden_buttons_16x10_1000__0
+  - first:
+      213: 849239025946326785
+    second: 1_oval_wooden_buttons_16x10_1000__1
+  - first:
+      213: -3564514364902842056
+    second: 1_oval_wooden_buttons_16x10_1000__2
+  - first:
+      213: 879053534635681111
+    second: 1_oval_wooden_buttons_16x10_1000__3
+  - first:
+      213: -4760869831109968382
+    second: 1_oval_wooden_buttons_16x10_1000__4
+  - first:
+      213: 7012687599367147309
+    second: 1_oval_wooden_buttons_16x10_1000__5
+  - first:
+      213: 2255385229601269515
+    second: 1_oval_wooden_buttons_16x10_1000__6
+  - first:
+      213: 2047870318778744396
+    second: 1_oval_wooden_buttons_16x10_1000__7
+  - first:
+      213: -5476989061101641079
+    second: 1_oval_wooden_buttons_16x10_1000__8
+  - first:
+      213: -7815268472472351323
+    second: 1_oval_wooden_buttons_16x10_1000__9
+  - first:
+      213: -8402300408733138105
+    second: 1_oval_wooden_buttons_16x10_1000__10
+  - first:
+      213: -2652328276853754211
+    second: 1_oval_wooden_buttons_16x10_1000__11
+  - first:
+      213: -2783708525769782957
+    second: 1_oval_wooden_buttons_16x10_1000__12
+  - first:
+      213: 3377384027997504144
+    second: 1_oval_wooden_buttons_16x10_1000__13
+  - first:
+      213: -3331538592142338649
+    second: 1_oval_wooden_buttons_16x10_1000__14
+  - first:
+      213: -352323236912964399
+    second: 1_oval_wooden_buttons_16x10_1000__15
+  - first:
+      213: -8401653457875499991
+    second: 1_oval_wooden_buttons_16x10_1000__16
+  - first:
+      213: -1787525396559366851
+    second: 1_oval_wooden_buttons_16x10_1000__17
+  - first:
+      213: -3637838774593374360
+    second: 1_oval_wooden_buttons_16x10_1000__18
+  - first:
+      213: -5635762681648379027
+    second: 1_oval_wooden_buttons_16x10_1000__19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 1_oval_wooden_buttons_16x10_1000__0
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 3079
+        width: 162
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c363e0993df2565e0800000000000000
+      internalID: -1917073480523827652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_oval_wooden_buttons_16x10_1000__1
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 3079
+        width: 162
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 107fde6056a19cb00800000000000000
+      internalID: 849239025946326785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_oval_wooden_buttons_16x10_1000__2
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 2759
+        width: 162
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 831603b121d488ec0800000000000000
+      internalID: -3564514364902842056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_oval_wooden_buttons_16x10_1000__3
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 2759
+        width: 162
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 755e2864886033c00800000000000000
+      internalID: 879053534635681111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_oval_wooden_buttons_16x10_1000__4
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 2439
+        width: 162
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20ef0dedc1efdedb0800000000000000
+      internalID: -4760869831109968382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_oval_wooden_buttons_16x10_1000__5
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 2439
+        width: 162
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2fc0118732125160800000000000000
+      internalID: 7012687599367147309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_oval_wooden_buttons_16x10_1000__6
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 2119
+        width: 162
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b07eb02baecbc4f10800000000000000
+      internalID: 2255385229601269515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_oval_wooden_buttons_16x10_1000__7
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 2119
+        width: 162
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4e7fd0743f7b6c10800000000000000
+      internalID: 2047870318778744396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_oval_wooden_buttons_16x10_1000__8
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 1799
+        width: 162
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 982265e9773ddf3b0800000000000000
+      internalID: -5476989061101641079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_oval_wooden_buttons_16x10_1000__9
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 1799
+        width: 162
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5adc9f93bb69a8390800000000000000
+      internalID: -7815268472472351323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_oval_wooden_buttons_16x10_1000__10
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 1479
+        width: 162
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7438759ab48056b80800000000000000
+      internalID: -8402300408733138105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_oval_wooden_buttons_16x10_1000__11
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 1479
+        width: 162
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d96786e1c79013bd0800000000000000
+      internalID: -2652328276853754211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_oval_wooden_buttons_16x10_1000__12
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 1159
+        width: 162
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 359044338d74e59d0800000000000000
+      internalID: -2783708525769782957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_oval_wooden_buttons_16x10_1000__13
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 1159
+        width: 162
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0928eda11e0eede20800000000000000
+      internalID: 3377384027997504144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_oval_wooden_buttons_16x10_1000__14
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 839
+        width: 162
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a5d9db3d4ff3c1d0800000000000000
+      internalID: -3331538592142338649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_oval_wooden_buttons_16x10_1000__15
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 839
+        width: 162
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dcdfa9f1eb4c1bf0800000000000000
+      internalID: -352323236912964399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_oval_wooden_buttons_16x10_1000__16
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 519
+        width: 162
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9240665a1b4576b80800000000000000
+      internalID: -8401653457875499991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_oval_wooden_buttons_16x10_1000__17
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 519
+        width: 162
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d35f61f5f1f6137e0800000000000000
+      internalID: -1787525396559366851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_oval_wooden_buttons_16x10_1000__18
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 199
+        width: 162
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 867383a98ecc38dc0800000000000000
+      internalID: -3637838774593374360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_oval_wooden_buttons_16x10_1000__19
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 199
+        width: 162
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6b02f953bfb9c1b0800000000000000
+      internalID: -5635762681648379027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      1_oval_wooden_buttons_16x10_1000__0: -1917073480523827652
+      1_oval_wooden_buttons_16x10_1000__1: 849239025946326785
+      1_oval_wooden_buttons_16x10_1000__10: -8402300408733138105
+      1_oval_wooden_buttons_16x10_1000__11: -2652328276853754211
+      1_oval_wooden_buttons_16x10_1000__12: -2783708525769782957
+      1_oval_wooden_buttons_16x10_1000__13: 3377384027997504144
+      1_oval_wooden_buttons_16x10_1000__14: -3331538592142338649
+      1_oval_wooden_buttons_16x10_1000__15: -352323236912964399
+      1_oval_wooden_buttons_16x10_1000__16: -8401653457875499991
+      1_oval_wooden_buttons_16x10_1000__17: -1787525396559366851
+      1_oval_wooden_buttons_16x10_1000__18: -3637838774593374360
+      1_oval_wooden_buttons_16x10_1000__19: -5635762681648379027
+      1_oval_wooden_buttons_16x10_1000__2: -3564514364902842056
+      1_oval_wooden_buttons_16x10_1000__3: 879053534635681111
+      1_oval_wooden_buttons_16x10_1000__4: -4760869831109968382
+      1_oval_wooden_buttons_16x10_1000__5: 7012687599367147309
+      1_oval_wooden_buttons_16x10_1000__6: 2255385229601269515
+      1_oval_wooden_buttons_16x10_1000__7: 2047870318778744396
+      1_oval_wooden_buttons_16x10_1000__8: -5476989061101641079
+      1_oval_wooden_buttons_16x10_1000__9: -7815268472472351323
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
