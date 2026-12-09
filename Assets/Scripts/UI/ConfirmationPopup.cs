@@ -10,21 +10,22 @@ public class ConfirmationPopup : BaseUIPanel
     [SerializeField] private Button confirmButton;
     [SerializeField] private Button cancelButton;
 
-    public void Setup(string message, Action onConfirm, Action onCancel)
+    public void Setup(string message, Action onConfirm = null, Action onCancel = null)
     {
+        IsPopup = true;
         messageText.text = message;
         confirmButton.onClick.RemoveAllListeners();
         confirmButton.onClick.AddListener(() =>
         {
-            UIManager.Instance.CloseTopPanel();
-            onConfirm?.Invoke(); 
+            UIManager.Instance.ClosePanel(this);
+            if (onConfirm != null) onConfirm?.Invoke(); 
         });
 
         cancelButton.onClick.RemoveAllListeners();
         cancelButton.onClick.AddListener(() =>
         {
-            UIManager.Instance.CloseTopPanel();
-            onCancel?.Invoke();
+            UIManager.Instance.ClosePanel(this);
+            if (onCancel != null) onCancel?.Invoke();
         });
     }
 

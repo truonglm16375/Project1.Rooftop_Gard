@@ -4,35 +4,40 @@
 using UnityEngine;
 using UnityEngine.UI;
 
+[RequireComponent(typeof(CanvasGroup))]
 public abstract class BaseUIPanel : MonoBehaviour
 {
-    protected CanvasGroup canvasGroup;
     public bool IsOpen { get; protected set; }
+    public bool IsPopup { get; protected set; } = false;
+
+    private CanvasGroup _canvasGroup;
+    protected CanvasGroup CanvasGroup
+    {
+        get
+        {
+            if (_canvasGroup == null) TryGetComponent<CanvasGroup>(out _canvasGroup);
+            return _canvasGroup;
+        }
+    }
 
     [Header("Base UI Settings")]
     [SerializeField] protected Button closeButton; 
     // Để trống nếu UI này không có nút tắt
     
-
-    protected virtual void Awake()
+    public virtual void OnInit()
     {
         if (closeButton != null)
         {
             closeButton.onClick.AddListener(OnCloseButtonClicked);
         }
-
-        TryGetComponent<CanvasGroup>(out canvasGroup);
-        
-        // Mặc định ẩn toàn bộ khi khởi tạo, UIManager sẽ quyết định mở cái nào
-        HideImmediate();
     }
 
     public virtual void Show()
     {  
         IsOpen = true;
-        canvasGroup.alpha = 1f;
-        canvasGroup.interactable = true;
-        canvasGroup.blocksRaycasts = true;
+        CanvasGroup.alpha = 1f;
+        CanvasGroup.interactable = true;
+        CanvasGroup.blocksRaycasts = true;
         transform.SetAsLastSibling(); // Đưa Panel này lên lớp hiển thị trên cùng
         OnShow();
     }
@@ -46,14 +51,14 @@ public abstract class BaseUIPanel : MonoBehaviour
     protected virtual void HideImmediate()
     {
         IsOpen = false;
-        canvasGroup.alpha = 0f;
-        canvasGroup.interactable = false;
-        canvasGroup.blocksRaycasts = false;
+        CanvasGroup.alpha = 0f;
+        CanvasGroup.interactable = false;
+        CanvasGroup.blocksRaycasts = false;
     }
 
     protected void OnCloseButtonClicked()
     {
-        Hide();
+        UIManager.Instance.ClosePanel(this);
     }
 
     public virtual void onCancel() { }

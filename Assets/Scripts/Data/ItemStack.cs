@@ -3,6 +3,6 @@ using UnityEngine;
 [System.Serializable]
 public class ItemStack
 {
-    public ItemData data;
+    public ItemData itemData;
     public int stock;
 }

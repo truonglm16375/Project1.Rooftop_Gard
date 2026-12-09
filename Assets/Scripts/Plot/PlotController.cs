@@ -27,14 +27,18 @@ public class PlotController : MonoBehaviour, IPointerClickHandler
         if (plant != null) plantController = plant.GetComponent<PlantController>();
     }
 
-    // ========= Hiển thị / Đóng Menu tương tác ==========
+    // =============================================
+    // ====== Hiển thị / Đóng Menu tương tác =======
+    // =============================================
     public void OnPointerClick(PointerEventData eventData) 
     {
         if (PlotManager.Instance.isClearMode)
         {
-            UIManager.Instance.ShowConfirmation(
-                "Xác nhận xóa cây? \n(Không hoàn trả hạt giống)",
-                () => DonDep()
+            UIManager.Instance.OpenPanel<ConfirmationPopup> ( 
+                confirmationPopup => confirmationPopup.Setup (
+                    "Xác nhận xóa cây? \n(Không hoàn trả hạt giống)",
+                    () => DonDep() 
+                )    
             );
             PlotManager.Instance.ToggleClearMode(); // Return to normal state
             return;
@@ -75,18 +79,10 @@ public class PlotController : MonoBehaviour, IPointerClickHandler
     // ==========================================
     public void OnGieoHatButton()
     {
-        UIManager.Instance.OpenSeedMenu((selectedSeed) =>
-        {
-            if (selectedSeed == null) return;
-            if (Inventory.Instance.SubstractItem(selectedSeed, 1))
-            {
-                if (!plant.activeSelf) plant.SetActive(true);
-                plantController.Plant(selectedSeed.plantData);
-            }
-        });
+        UIManager.Instance.OpenPanel<SeedMenuUI>( 
+            seedMenu => seedMenu.Setup(OnSeedSelected));
         DisableActionMenu();
     }
-  
     public void OnThuHoachButton()
     {
         plantController.Harvest();
@@ -102,7 +98,16 @@ public class PlotController : MonoBehaviour, IPointerClickHandler
         plantController.ClearPlant();
         DisableActionMenu();
     }
+
     // =======  =========
+    private void OnSeedSelected(SeedData selectedSeed) {
+        if (selectedSeed == null) return;
+        if (InventoryManager.Instance.SubtractItem(selectedSeed, 1))
+        {
+            if (!plant.activeSelf) plant.SetActive(true);
+            plantController.Plant(selectedSeed.plantData);
+        }
+    }
     public void ConsumeWater()
     {
         isWatered = false;
