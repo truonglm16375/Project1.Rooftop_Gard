@@ -1,0 +1,1729 @@
+fileFormatVersion: 2
+guid: 7fc82e8863089f744a58d5b4c69ac9ab
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1672572781792913660
+    second: free_vergetables_48x48_500__0
+  - first:
+      213: -6079719824932415550
+    second: free_vergetables_48x48_500__1
+  - first:
+      213: -4415847411228022631
+    second: free_vergetables_48x48_500__2
+  - first:
+      213: 1907377001990838817
+    second: free_vergetables_48x48_500__3
+  - first:
+      213: 803660527741978847
+    second: free_vergetables_48x48_500__4
+  - first:
+      213: 852173758821193120
+    second: free_vergetables_48x48_500__5
+  - first:
+      213: -9038684328805478796
+    second: free_vergetables_48x48_500__6
+  - first:
+      213: 32075510006752490
+    second: free_vergetables_48x48_500__7
+  - first:
+      213: 7233582660922355513
+    second: free_vergetables_48x48_500__8
+  - first:
+      213: 8223808407906533142
+    second: free_vergetables_48x48_500__9
+  - first:
+      213: -889380292624851832
+    second: free_vergetables_48x48_500__10
+  - first:
+      213: 4010432911623579776
+    second: free_vergetables_48x48_500__11
+  - first:
+      213: 4248892966258371526
+    second: free_vergetables_48x48_500__12
+  - first:
+      213: 5909086279881444997
+    second: free_vergetables_48x48_500__13
+  - first:
+      213: -8270756532124600238
+    second: free_vergetables_48x48_500__14
+  - first:
+      213: -3872846566238088848
+    second: free_vergetables_48x48_500__15
+  - first:
+      213: -3958381275312076535
+    second: free_vergetables_48x48_500__16
+  - first:
+      213: 4212537263321410302
+    second: free_vergetables_48x48_500__17
+  - first:
+      213: 6958710539016288692
+    second: free_vergetables_48x48_500__18
+  - first:
+      213: -7569611894365718305
+    second: free_vergetables_48x48_500__19
+  - first:
+      213: -6352893632329340538
+    second: free_vergetables_48x48_500__20
+  - first:
+      213: 8640145149611298866
+    second: free_vergetables_48x48_500__21
+  - first:
+      213: 1613996849585513613
+    second: free_vergetables_48x48_500__22
+  - first:
+      213: -2246242572877487309
+    second: free_vergetables_48x48_500__23
+  - first:
+      213: -6516474955447182292
+    second: free_vergetables_48x48_500__24
+  - first:
+      213: 6814534794367954213
+    second: free_vergetables_48x48_500__25
+  - first:
+      213: -2450833601015232738
+    second: free_vergetables_48x48_500__26
+  - first:
+      213: -5108135132790498652
+    second: free_vergetables_48x48_500__27
+  - first:
+      213: -2993198037244177006
+    second: free_vergetables_48x48_500__28
+  - first:
+      213: -1590664391249472444
+    second: free_vergetables_48x48_500__29
+  - first:
+      213: -7548886742500538982
+    second: free_vergetables_48x48_500__30
+  - first:
+      213: 1244032571367404003
+    second: free_vergetables_48x48_500__31
+  - first:
+      213: 3994902314218288688
+    second: free_vergetables_48x48_500__32
+  - first:
+      213: -5962348108311051799
+    second: free_vergetables_48x48_500__33
+  - first:
+      213: -6974302151683340311
+    second: free_vergetables_48x48_500__34
+  - first:
+      213: -7632319824030665412
+    second: free_vergetables_48x48_500__35
+  - first:
+      213: -6439539083525151
+    second: free_vergetables_48x48_500__36
+  - first:
+      213: 8250890443715460819
+    second: free_vergetables_48x48_500__37
+  - first:
+      213: -3986131004296764551
+    second: free_vergetables_48x48_500__38
+  - first:
+      213: 3021783689353444955
+    second: free_vergetables_48x48_500__39
+  - first:
+      213: -4176069366716212999
+    second: free_vergetables_48x48_500__40
+  - first:
+      213: -7470818664965114525
+    second: free_vergetables_48x48_500__41
+  - first:
+      213: -4758060974830040908
+    second: free_vergetables_48x48_500__42
+  - first:
+      213: 2829296412237345221
+    second: free_vergetables_48x48_500__43
+  - first:
+      213: -3087548733746760381
+    second: free_vergetables_48x48_500__44
+  - first:
+      213: 1035335874808449768
+    second: free_vergetables_48x48_500__45
+  - first:
+      213: -1155910785152917620
+    second: free_vergetables_48x48_500__46
+  - first:
+      213: 649370451681678001
+    second: free_vergetables_48x48_500__47
+  - first:
+      213: -7119781109283572339
+    second: free_vergetables_48x48_500__48
+  - first:
+      213: 2281395658961381071
+    second: free_vergetables_48x48_500__49
+  - first:
+      213: -5736129286511651137
+    second: free_vergetables_48x48_500__50
+  - first:
+      213: 4216117901869026688
+    second: free_vergetables_48x48_500__51
+  - first:
+      213: 1290576471290269149
+    second: free_vergetables_48x48_500__52
+  - first:
+      213: 4753552434432974105
+    second: free_vergetables_48x48_500__53
+  - first:
+      213: 8428692221530340736
+    second: free_vergetables_48x48_500__54
+  - first:
+      213: 7900521115117939149
+    second: free_vergetables_48x48_500__55
+  - first:
+      213: 8641049203977834416
+    second: free_vergetables_48x48_500__56
+  - first:
+      213: -5907026167393891585
+    second: free_vergetables_48x48_500__57
+  - first:
+      213: -2016512835112784772
+    second: free_vergetables_48x48_500__58
+  - first:
+      213: 6832457386697450420
+    second: free_vergetables_48x48_500__59
+  - first:
+      213: 5126500574954648621
+    second: free_vergetables_48x48_500__60
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__0
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 1079
+        width: 72
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4071f38aae3d9c8e0800000000000000
+      internalID: -1672572781792913660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__1
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 1124
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c7d00de70f70aba0800000000000000
+      internalID: -6079719824932415550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__2
+      rect:
+        serializedVersion: 2
+        x: 2694
+        y: 1004
+        width: 207
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 998ec67fc22c7b2c0800000000000000
+      internalID: -4415847411228022631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__3
+      rect:
+        serializedVersion: 2
+        x: 2964
+        y: 1004
+        width: 172
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12ad960174d587a10800000000000000
+      internalID: 1907377001990838817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__4
+      rect:
+        serializedVersion: 2
+        x: 3199
+        y: 1059
+        width: 82
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd84014fdfc272b00800000000000000
+      internalID: 803660527741978847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__5
+      rect:
+        serializedVersion: 2
+        x: 3359
+        y: 1059
+        width: 82
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a55275c48783db00800000000000000
+      internalID: 852173758821193120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__6
+      rect:
+        serializedVersion: 2
+        x: 3519
+        y: 1059
+        width: 82
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47ec8a0fd74209280800000000000000
+      internalID: -9038684328805478796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__7
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 1104
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae421f3a184f17000800000000000000
+      internalID: 32075510006752490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__8
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 1094
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93fa3bdda19d26460800000000000000
+      internalID: 7233582660922355513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__9
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 999
+        width: 92
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61fb326ec26d02270800000000000000
+      internalID: 8223808407906533142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__10
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 999
+        width: 57
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88cdcd3065948a3f0800000000000000
+      internalID: -889380292624851832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__11
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 999
+        width: 87
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 088ebd42c7be7a730800000000000000
+      internalID: 4010432911623579776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__12
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 999
+        width: 82
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cb6c7624a917fa30800000000000000
+      internalID: 4248892966258371526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__13
+      rect:
+        serializedVersion: 2
+        x: 2504
+        y: 999
+        width: 87
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58ec773f9aa410250800000000000000
+      internalID: 5909086279881444997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__14
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 839
+        width: 72
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 258b8fe11ce583d80800000000000000
+      internalID: -8270756532124600238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__15
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 879
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07199c53192e04ac0800000000000000
+      internalID: -3872846566238088848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__16
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 884
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9094777d3310119c0800000000000000
+      internalID: -3958381275312076535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__17
+      rect:
+        serializedVersion: 2
+        x: 2709
+        y: 804
+        width: 167
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efa6e5f6250f57a30800000000000000
+      internalID: 4212537263321410302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__18
+      rect:
+        serializedVersion: 2
+        x: 2959
+        y: 804
+        width: 152
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b935dccd5e429060800000000000000
+      internalID: 6958710539016288692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__19
+      rect:
+        serializedVersion: 2
+        x: 3234
+        y: 839
+        width: 77
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd872cc661653f690800000000000000
+      internalID: -7569611894365718305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__20
+      rect:
+        serializedVersion: 2
+        x: 3469
+        y: 839
+        width: 87
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6892b2586ecf5d7a0800000000000000
+      internalID: -6352893632329340538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__21
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 859
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23055627c36f7e770800000000000000
+      internalID: 8640145149611298866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__22
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 764
+        width: 47
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d84e4285591166610800000000000000
+      internalID: 1613996849585513613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__23
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 759
+        width: 72
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3332744f74eb3d0e0800000000000000
+      internalID: -2246242572877487309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__24
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 759
+        width: 67
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2c57d4cd84d095a0800000000000000
+      internalID: -6516474955447182292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__25
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 759
+        width: 97
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52d67df5a47129e50800000000000000
+      internalID: 6814534794367954213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__26
+      rect:
+        serializedVersion: 2
+        x: 2499
+        y: 759
+        width: 97
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1745ef23d3ecfdd0800000000000000
+      internalID: -2450833601015232738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__27
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 599
+        width: 72
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aa545929224c19b0800000000000000
+      internalID: -5108135132790498652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__28
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 644
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2951aa76e360676d0800000000000000
+      internalID: -2993198037244177006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__29
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 519
+        width: 92
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44456b2f923dce9e0800000000000000
+      internalID: -1590664391249472444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__30
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 519
+        width: 117
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a95899fd087fc3790800000000000000
+      internalID: -7548886742500538982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__31
+      rect:
+        serializedVersion: 2
+        x: 1289
+        y: 519
+        width: 117
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e1be515801b34110800000000000000
+      internalID: 1244032571367404003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__32
+      rect:
+        serializedVersion: 2
+        x: 1529
+        y: 519
+        width: 117
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 036fd572d7eb07730800000000000000
+      internalID: 3994902314218288688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__33
+      rect:
+        serializedVersion: 2
+        x: 1769
+        y: 519
+        width: 117
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e1c5e04cfb714da0800000000000000
+      internalID: -5962348108311051799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__34
+      rect:
+        serializedVersion: 2
+        x: 2744
+        y: 599
+        width: 102
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e70cacf42d463f90800000000000000
+      internalID: -6974302151683340311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__35
+      rect:
+        serializedVersion: 2
+        x: 2984
+        y: 599
+        width: 102
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c35fa7cce8d841690800000000000000
+      internalID: -7632319824030665412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__36
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 614
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e3c868f54f19eff0800000000000000
+      internalID: -6439539083525151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__37
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 614
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3de335ab42d018270800000000000000
+      internalID: 8250890443715460819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__38
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 519
+        width: 47
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97368b498fa6ea8c0800000000000000
+      internalID: -3986131004296764551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__39
+      rect:
+        serializedVersion: 2
+        x: 2514
+        y: 519
+        width: 102
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5e3bff51488fe920800000000000000
+      internalID: 3021783689353444955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__40
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 359
+        width: 72
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f85d77690f9b06c0800000000000000
+      internalID: -4176069366716212999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__41
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 394
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 365756d9102525890800000000000000
+      internalID: -7470818664965114525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__42
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 404
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b84b9fa0c8f7fdb0800000000000000
+      internalID: -4758060974830040908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__43
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 279
+        width: 87
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c1b1bfb81ea34720800000000000000
+      internalID: 2829296412237345221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__44
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 279
+        width: 132
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 345315209c2d625d0800000000000000
+      internalID: -3087548733746760381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__45
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 279
+        width: 167
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea0d212e704e5e00800000000000000
+      internalID: 1035335874808449768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__46
+      rect:
+        serializedVersion: 2
+        x: 2724
+        y: 284
+        width: 122
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8fdae2e34165ffe0800000000000000
+      internalID: -1155910785152917620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__47
+      rect:
+        serializedVersion: 2
+        x: 2969
+        y: 294
+        width: 127
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b21f1c3cf6030900800000000000000
+      internalID: 649370451681678001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__48
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 374
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d85bd96adc4713d90800000000000000
+      internalID: -7119781109283572339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__49
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 374
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc6e284b34529af10800000000000000
+      internalID: 2281395658961381071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__50
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 279
+        width: 52
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb612c32ecc2560b0800000000000000
+      internalID: -5736129286511651137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__51
+      rect:
+        serializedVersion: 2
+        x: 2479
+        y: 279
+        width: 157
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08d8110d4e8a28a30800000000000000
+      internalID: 4216117901869026688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__52
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 119
+        width: 72
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dddcbbe767c09e110800000000000000
+      internalID: 1290576471290269149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__53
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 129
+        width: 37
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91d1293f0c208f140800000000000000
+      internalID: 4753552434432974105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__54
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 39
+        width: 127
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08df9691beab8f470800000000000000
+      internalID: 8428692221530340736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__55
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 39
+        width: 162
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc9e31f681a44ad60800000000000000
+      internalID: 7900521115117939149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__56
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 39
+        width: 137
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bf45c1087c2be770800000000000000
+      internalID: 8641049203977834416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__57
+      rect:
+        serializedVersion: 2
+        x: 2494
+        y: 39
+        width: 117
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffacc8d5ff6060ea0800000000000000
+      internalID: -5907026167393891585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__58
+      rect:
+        serializedVersion: 2
+        x: 2744
+        y: 104
+        width: 97
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7c261aa248e304e0800000000000000
+      internalID: -2016512835112784772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__59
+      rect:
+        serializedVersion: 2
+        x: 2989
+        y: 104
+        width: 92
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b368151bc3c1de50800000000000000
+      internalID: 6832457386697450420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: free_vergetables_48x48_500__60
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 39
+        width: 57
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d24f10f8c1df42740800000000000000
+      internalID: 5126500574954648621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      free_vergetables_48x48_500__0: -1672572781792913660
+      free_vergetables_48x48_500__1: -6079719824932415550
+      free_vergetables_48x48_500__10: -889380292624851832
+      free_vergetables_48x48_500__11: 4010432911623579776
+      free_vergetables_48x48_500__12: 4248892966258371526
+      free_vergetables_48x48_500__13: 5909086279881444997
+      free_vergetables_48x48_500__14: -8270756532124600238
+      free_vergetables_48x48_500__15: -3872846566238088848
+      free_vergetables_48x48_500__16: -3958381275312076535
+      free_vergetables_48x48_500__17: 4212537263321410302
+      free_vergetables_48x48_500__18: 6958710539016288692
+      free_vergetables_48x48_500__19: -7569611894365718305
+      free_vergetables_48x48_500__2: -4415847411228022631
+      free_vergetables_48x48_500__20: -6352893632329340538
+      free_vergetables_48x48_500__21: 8640145149611298866
+      free_vergetables_48x48_500__22: 1613996849585513613
+      free_vergetables_48x48_500__23: -2246242572877487309
+      free_vergetables_48x48_500__24: -6516474955447182292
+      free_vergetables_48x48_500__25: 6814534794367954213
+      free_vergetables_48x48_500__26: -2450833601015232738
+      free_vergetables_48x48_500__27: -5108135132790498652
+      free_vergetables_48x48_500__28: -2993198037244177006
+      free_vergetables_48x48_500__29: -1590664391249472444
+      free_vergetables_48x48_500__3: 1907377001990838817
+      free_vergetables_48x48_500__30: -7548886742500538982
+      free_vergetables_48x48_500__31: 1244032571367404003
+      free_vergetables_48x48_500__32: 3994902314218288688
+      free_vergetables_48x48_500__33: -5962348108311051799
+      free_vergetables_48x48_500__34: -6974302151683340311
+      free_vergetables_48x48_500__35: -7632319824030665412
+      free_vergetables_48x48_500__36: -6439539083525151
+      free_vergetables_48x48_500__37: 8250890443715460819
+      free_vergetables_48x48_500__38: -3986131004296764551
+      free_vergetables_48x48_500__39: 3021783689353444955
+      free_vergetables_48x48_500__4: 803660527741978847
+      free_vergetables_48x48_500__40: -4176069366716212999
+      free_vergetables_48x48_500__41: -7470818664965114525
+      free_vergetables_48x48_500__42: -4758060974830040908
+      free_vergetables_48x48_500__43: 2829296412237345221
+      free_vergetables_48x48_500__44: -3087548733746760381
+      free_vergetables_48x48_500__45: 1035335874808449768
+      free_vergetables_48x48_500__46: -1155910785152917620
+      free_vergetables_48x48_500__47: 649370451681678001
+      free_vergetables_48x48_500__48: -7119781109283572339
+      free_vergetables_48x48_500__49: 2281395658961381071
+      free_vergetables_48x48_500__5: 852173758821193120
+      free_vergetables_48x48_500__50: -5736129286511651137
+      free_vergetables_48x48_500__51: 4216117901869026688
+      free_vergetables_48x48_500__52: 1290576471290269149
+      free_vergetables_48x48_500__53: 4753552434432974105
+      free_vergetables_48x48_500__54: 8428692221530340736
+      free_vergetables_48x48_500__55: 7900521115117939149
+      free_vergetables_48x48_500__56: 8641049203977834416
+      free_vergetables_48x48_500__57: -5907026167393891585
+      free_vergetables_48x48_500__58: -2016512835112784772
+      free_vergetables_48x48_500__59: 6832457386697450420
+      free_vergetables_48x48_500__6: -9038684328805478796
+      free_vergetables_48x48_500__60: 5126500574954648621
+      free_vergetables_48x48_500__7: 32075510006752490
+      free_vergetables_48x48_500__8: 7233582660922355513
+      free_vergetables_48x48_500__9: 8223808407906533142
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

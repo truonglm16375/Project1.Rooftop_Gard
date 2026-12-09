@@ -1,0 +1,559 @@
+fileFormatVersion: 2
+guid: 573c12590012e6d42a5d6cd126d27f8d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1392765552057633486
+    second: 1_wooden_bars_1000__0
+  - first:
+      213: 3425171169423831443
+    second: 1_wooden_bars_1000__1
+  - first:
+      213: -639513680644069021
+    second: 1_wooden_bars_1000__2
+  - first:
+      213: -7744941877242064059
+    second: 1_wooden_bars_1000__3
+  - first:
+      213: 1497969697010990658
+    second: 1_wooden_bars_1000__4
+  - first:
+      213: -8285010802338422138
+    second: 1_wooden_bars_1000__5
+  - first:
+      213: 7992152733410332287
+    second: 1_wooden_bars_1000__6
+  - first:
+      213: -7417553894516799938
+    second: 1_wooden_bars_1000__7
+  - first:
+      213: -527654280415774200
+    second: 1_wooden_bars_1000__8
+  - first:
+      213: 3473738678836675218
+    second: 1_wooden_bars_1000__9
+  - first:
+      213: 5439735654634229090
+    second: 1_wooden_bars_1000__10
+  - first:
+      213: -7504185384358865454
+    second: 1_wooden_bars_1000__11
+  - first:
+      213: -6974974406434078255
+    second: 1_wooden_bars_1000__12
+  - first:
+      213: -1056750445466917477
+    second: 1_wooden_bars_1000__13
+  - first:
+      213: 7850953991974012307
+    second: 1_wooden_bars_1000__14
+  - first:
+      213: -2384263215180617468
+    second: 1_wooden_bars_1000__15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 1_wooden_bars_1000__0
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 2899
+        width: 322
+        height: 122
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 35, y: 35, z: 35, w: 35}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 235343e0c17ebace0800000000000000
+      internalID: -1392765552057633486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_wooden_bars_1000__1
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 2739
+        width: 642
+        height: 122
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 391ba600807a88f20800000000000000
+      internalID: 3425171169423831443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_wooden_bars_1000__2
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 2579
+        width: 962
+        height: 122
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 369253c12bdff17f0800000000000000
+      internalID: -639513680644069021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_wooden_bars_1000__3
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 2419
+        width: 1282
+        height: 122
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54390f8a560748490800000000000000
+      internalID: -7744941877242064059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_wooden_bars_1000__4
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 2129
+        width: 262
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24eb3aab08bd9c410800000000000000
+      internalID: 1497969697010990658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_wooden_bars_1000__5
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 1969
+        width: 582
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6822856329ab50d80800000000000000
+      internalID: -8285010802338422138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_wooden_bars_1000__6
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 1809
+        width: 902
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e07991194d9ee60800000000000000
+      internalID: 7992152733410332287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_wooden_bars_1000__7
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 1649
+        width: 1222
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e36c207680e8f0990800000000000000
+      internalID: -7417553894516799938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_wooden_bars_1000__8
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 1329
+        width: 262
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80a7a934a356da8f0800000000000000
+      internalID: -527654280415774200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_wooden_bars_1000__9
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 1169
+        width: 582
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 292489a7ce2353030800000000000000
+      internalID: 3473738678836675218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_wooden_bars_1000__10
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 1009
+        width: 902
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26d0086c1c2dd7b40800000000000000
+      internalID: 5439735654634229090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_wooden_bars_1000__11
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 849
+        width: 1222
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d59c9cd627cbd790800000000000000
+      internalID: -7504185384358865454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_wooden_bars_1000__12
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 689
+        width: 262
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d14e0b7bb9e33f90800000000000000
+      internalID: -6974974406434078255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_wooden_bars_1000__13
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 529
+        width: 582
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9565b9911ba551f0800000000000000
+      internalID: -1056750445466917477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_wooden_bars_1000__14
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 369
+        width: 902
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 395cb8f3f0134fc60800000000000000
+      internalID: 7850953991974012307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_wooden_bars_1000__15
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 209
+        width: 1222
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 409e028fc3569eed0800000000000000
+      internalID: -2384263215180617468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1b7713b35eeacbb40b7ef1404391410a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      1_wooden_bars_1000__0: -1392765552057633486
+      1_wooden_bars_1000__1: 3425171169423831443
+      1_wooden_bars_1000__10: 5439735654634229090
+      1_wooden_bars_1000__11: -7504185384358865454
+      1_wooden_bars_1000__12: -6974974406434078255
+      1_wooden_bars_1000__13: -1056750445466917477
+      1_wooden_bars_1000__14: 7850953991974012307
+      1_wooden_bars_1000__15: -2384263215180617468
+      1_wooden_bars_1000__2: -639513680644069021
+      1_wooden_bars_1000__3: -7744941877242064059
+      1_wooden_bars_1000__4: 1497969697010990658
+      1_wooden_bars_1000__5: -8285010802338422138
+      1_wooden_bars_1000__6: 7992152733410332287
+      1_wooden_bars_1000__7: -7417553894516799938
+      1_wooden_bars_1000__8: -527654280415774200
+      1_wooden_bars_1000__9: 3473738678836675218
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

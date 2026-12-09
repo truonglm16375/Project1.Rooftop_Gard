@@ -1,0 +1,663 @@
+fileFormatVersion: 2
+guid: e3a7abb163da5fd4d8d962399fe7b7a6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1301735039797548515
+    second: 1_wooden_block_48x48_1000__0
+  - first:
+      213: 3459200401811597031
+    second: 1_wooden_block_48x48_1000__1
+  - first:
+      213: -3271100570728801100
+    second: 1_wooden_block_48x48_1000__2
+  - first:
+      213: -9042721716750274025
+    second: 1_wooden_block_48x48_1000__3
+  - first:
+      213: -1009884713085494969
+    second: 1_wooden_block_48x48_1000__4
+  - first:
+      213: 856948683320665859
+    second: 1_wooden_block_48x48_1000__5
+  - first:
+      213: -3090770798705586461
+    second: 1_wooden_block_48x48_1000__6
+  - first:
+      213: 2079778910472278290
+    second: 1_wooden_block_48x48_1000__7
+  - first:
+      213: -6751416905273321646
+    second: 1_wooden_block_48x48_1000__8
+  - first:
+      213: 2089037164112984678
+    second: 1_wooden_block_48x48_1000__9
+  - first:
+      213: 5876619490587086209
+    second: 1_wooden_block_48x48_1000__10
+  - first:
+      213: 1425313330167580836
+    second: 1_wooden_block_48x48_1000__11
+  - first:
+      213: -8104065440279573221
+    second: 1_wooden_block_48x48_1000__12
+  - first:
+      213: 5103103534887968657
+    second: 1_wooden_block_48x48_1000__13
+  - first:
+      213: 4888559523314175920
+    second: 1_wooden_block_48x48_1000__14
+  - first:
+      213: -6940115149708154196
+    second: 1_wooden_block_48x48_1000__15
+  - first:
+      213: 7429605215070465304
+    second: 1_wooden_block_48x48_1000__16
+  - first:
+      213: -468063658063118216
+    second: 1_wooden_block_48x48_1000__17
+  - first:
+      213: -9152560901766795058
+    second: 1_wooden_block_48x48_1000__18
+  - first:
+      213: -7111568419664520183
+    second: 1_wooden_block_48x48_1000__19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 1_wooden_block_48x48_1000__0
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 5859
+        width: 482
+        height: 482
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1a2031d0ee4fede0800000000000000
+      internalID: -1301735039797548515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_wooden_block_48x48_1000__1
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 5859
+        width: 482
+        height: 482
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e66ed4107c810030800000000000000
+      internalID: 3459200401811597031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_wooden_block_48x48_1000__2
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 5219
+        width: 482
+        height: 482
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bcd129ac57ba92d0800000000000000
+      internalID: -3271100570728801100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_wooden_block_48x48_1000__3
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 5219
+        width: 482
+        height: 482
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 712b36e428cc18280800000000000000
+      internalID: -9042721716750274025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_wooden_block_48x48_1000__4
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 4579
+        width: 482
+        height: 482
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 749117c343b2cf1f0800000000000000
+      internalID: -1009884713085494969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_wooden_block_48x48_1000__5
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 4579
+        width: 482
+        height: 482
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3072114894e74eb00800000000000000
+      internalID: 856948683320665859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_wooden_block_48x48_1000__6
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 3939
+        width: 482
+        height: 482
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eec00d85506b15d0800000000000000
+      internalID: -3090770798705586461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_wooden_block_48x48_1000__7
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 3939
+        width: 482
+        height: 482
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2119c0266ebdcdc10800000000000000
+      internalID: 2079778910472278290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_wooden_block_48x48_1000__8
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 3299
+        width: 482
+        height: 482
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 257dd9e58162e42a0800000000000000
+      internalID: -6751416905273321646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_wooden_block_48x48_1000__9
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 3299
+        width: 482
+        height: 482
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66a3b898b30cdfc10800000000000000
+      internalID: 2089037164112984678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_wooden_block_48x48_1000__10
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 2659
+        width: 482
+        height: 482
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18d84908a42fd8150800000000000000
+      internalID: 5876619490587086209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_wooden_block_48x48_1000__11
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 2659
+        width: 482
+        height: 482
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a884421ceab7c310800000000000000
+      internalID: 1425313330167580836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_wooden_block_48x48_1000__12
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 2019
+        width: 482
+        height: 482
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1dcd935b63988f80800000000000000
+      internalID: -8104065440279573221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_wooden_block_48x48_1000__13
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 2019
+        width: 482
+        height: 482
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19f9909a0add1d640800000000000000
+      internalID: 5103103534887968657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_wooden_block_48x48_1000__14
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 1379
+        width: 482
+        height: 482
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bf8e7a5cf6a7d340800000000000000
+      internalID: 4888559523314175920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_wooden_block_48x48_1000__15
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 1379
+        width: 482
+        height: 482
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caaa659aa02cfaf90800000000000000
+      internalID: -6940115149708154196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_wooden_block_48x48_1000__16
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 739
+        width: 482
+        height: 482
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81d2aa154924b1760800000000000000
+      internalID: 7429605215070465304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_wooden_block_48x48_1000__17
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 739
+        width: 482
+        height: 482
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 870c0e8359a1189f0800000000000000
+      internalID: -468063658063118216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_wooden_block_48x48_1000__18
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 99
+        width: 482
+        height: 482
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec0bf092a529bf080800000000000000
+      internalID: -9152560901766795058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1_wooden_block_48x48_1000__19
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 99
+        width: 482
+        height: 482
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90c92067332ae4d90800000000000000
+      internalID: -7111568419664520183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      1_wooden_block_48x48_1000__0: -1301735039797548515
+      1_wooden_block_48x48_1000__1: 3459200401811597031
+      1_wooden_block_48x48_1000__10: 5876619490587086209
+      1_wooden_block_48x48_1000__11: 1425313330167580836
+      1_wooden_block_48x48_1000__12: -8104065440279573221
+      1_wooden_block_48x48_1000__13: 5103103534887968657
+      1_wooden_block_48x48_1000__14: 4888559523314175920
+      1_wooden_block_48x48_1000__15: -6940115149708154196
+      1_wooden_block_48x48_1000__16: 7429605215070465304
+      1_wooden_block_48x48_1000__17: -468063658063118216
+      1_wooden_block_48x48_1000__18: -9152560901766795058
+      1_wooden_block_48x48_1000__19: -7111568419664520183
+      1_wooden_block_48x48_1000__2: -3271100570728801100
+      1_wooden_block_48x48_1000__3: -9042721716750274025
+      1_wooden_block_48x48_1000__4: -1009884713085494969
+      1_wooden_block_48x48_1000__5: 856948683320665859
+      1_wooden_block_48x48_1000__6: -3090770798705586461
+      1_wooden_block_48x48_1000__7: 2079778910472278290
+      1_wooden_block_48x48_1000__8: -6751416905273321646
+      1_wooden_block_48x48_1000__9: 2089037164112984678
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
