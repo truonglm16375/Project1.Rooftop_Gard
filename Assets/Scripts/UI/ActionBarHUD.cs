@@ -18,9 +18,7 @@ public class ActionBarHUD : MonoBehaviour
         donDepB.onClick.AddListener(() => PlotManager.Instance.ToggleClearMode());
         pauseB.onClick.AddListener(() => GameManager.Instance.TogglePause());
         inventoryB.onClick.AddListener(() => UIManager.Instance.OpenPanel<InventoryUI>());
-        shopB.onClick.AddListener(() => UIManager.Instance.OpenPanel<ShopUI>(
-            panel => panel.OnInit()
-        ));
+        shopB.onClick.AddListener(() => UIManager.Instance.OpenPanel<ShopUI>());
     }
 
     private void OnEnable()

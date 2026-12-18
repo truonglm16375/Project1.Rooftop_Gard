@@ -43,7 +43,10 @@ public sealed class InventoryManager : MonoBehaviour
 
     private void BindInventoryEvents(Inventory target)
     {
-        if (target == null) return;
+        if (target == null) {
+            Debug.Log("Inventory này vô giá trị.");
+            return;
+        }
         target.OnInventoryChanged -= HandleInventoryChanged;
         target.OnInventoryChanged += HandleInventoryChanged;
     }
