@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 17da19f64ba7da14bbdf5f3d74f68790, type: 3}
+  m_Name: "C\xE0 chua(qu\u1EA3)"
+  m_EditorClassIdentifier: Assembly-CSharp::PlantProductData
+  itemName: "C\xE0 chua"
+  itemIcon: {fileID: -5843963169902746445, guid: ba25eea4232ce5d498c4cba7a925ab43, type: 3}
+  description: 
+  itemType: 1
+  price: 0
+  sellPrice: 0

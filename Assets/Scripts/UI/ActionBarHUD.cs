@@ -4,6 +4,8 @@ using System;
 
 public class ActionBarHUD : MonoBehaviour
 {
+    [Header("Cấu hình Cửa hàng")]
+    [SerializeField] private Button shopB;
     [Header("Cấu hình Kho đồ")]
     [SerializeField] private Button inventoryB;
     [Header("Cấu hình Tạm dừng")]
@@ -16,6 +18,9 @@ public class ActionBarHUD : MonoBehaviour
         donDepB.onClick.AddListener(() => PlotManager.Instance.ToggleClearMode());
         pauseB.onClick.AddListener(() => GameManager.Instance.TogglePause());
         inventoryB.onClick.AddListener(() => UIManager.Instance.OpenPanel<InventoryUI>());
+        shopB.onClick.AddListener(() => UIManager.Instance.OpenPanel<ShopUI>(
+            panel => panel.OnInit()
+        ));
     }
 
     private void OnEnable()
@@ -26,7 +31,7 @@ public class ActionBarHUD : MonoBehaviour
     private void OnDisable()
     {
         if (PlotManager.Instance != null)
-            PlotManager.Instance.OnClearModeChange += UpdateClearButtonVisual;
+            PlotManager.Instance.OnClearModeChange -= UpdateClearButtonVisual;
     }
     
     private void UpdateClearButtonVisual(bool isActive)
