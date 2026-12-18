@@ -1,3 +1,6 @@
+# ==========================================
+# Unity Generated Folders
+# ==========================================
 /[Ll]ibrary/
 /[Tt]emp/
 /[Oo]bj/
@@ -5,13 +8,63 @@
 /[Bb]uilds/
 /[Ll]ogs/
 /[Uu]serSettings/
-/.vs/
-/.vscode/
+
+# Memory & Recording caches
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Asset store & Package caches
+/[Aa]ssets/[Aa]sset[Ss]tore[Tt]ools*
+/[Aa]ssets/[Pp]lugins/Editor/JetBrains*
+
+# ==========================================
+# IDEs & Solution Files (VS, VS Code, Rider)
+# ==========================================
+.vs/
+.vscode/
+.idea/
 *.csproj
 *.unityproj
 *.sln
 *.suo
 *.tmp
 *.user
+*.userprefs
 *.pidb
 *.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# ==========================================
+# Unity Crash Reports & Build Artifacts
+# ==========================================
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# Crashlytics / PlasticSCM / Addressables
+crashlytics-build.properties
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+/[Aa]ssets/[Ss]treaming[Aa]ssets/aa.meta
+/[Aa]ssets/[Ss]treaming[Aa]ssets/aa/*
+
+# ==========================================
+# OS Generated Files
+# ==========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+*.slnx
