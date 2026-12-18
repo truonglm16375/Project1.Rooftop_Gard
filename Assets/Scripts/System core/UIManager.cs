@@ -24,12 +24,10 @@ public class UIManager : MonoBehaviour
     {
         if (Instance != null && Instance != this) { Destroy(gameObject); return; }
         Instance = this;
+    }
 
-        foreach (Canvas canvas in GetComponentsInChildren<Canvas>(true))
-        {
-            canvas.gameObject.SetActive(true);
-        }
-        
+    private void Start()
+    {
         BaseUIPanel[] panels = GetComponentsInChildren<BaseUIPanel>(true);
         foreach (var panel in panels)
         {
@@ -43,10 +41,12 @@ public class UIManager : MonoBehaviour
                 Debug.LogError($"Không thể hide panel [{panel.name}] (Type: {panel.GetType().Name}). Lỗi: {ex}", panel);
             }
         }
-    }
 
-    private void Start()
-    {
+        foreach (Canvas canvas in GetComponentsInChildren<Canvas>(true))
+        {
+            canvas.gameObject.SetActive(true);
+        }
+
         blocker.SetActive(false);
         blockerButton.onClick.AddListener(() => {
             panelStack.Peek().onCancel();
@@ -135,9 +135,9 @@ public class UIManager : MonoBehaviour
     private void UpdateBlockerBehind(BaseUIPanel targetPanel)
     {
         blocker.SetActive(true);
-        // Bước 1: Ép panel mục tiêu lên vị trí cuối cùng (trên cùng màn hình)
+        // B1: Ép panel mục tiêu lên vị trí cuối cùng (trên cùng màn hình)
         targetPanel.transform.SetAsLastSibling();
-        // Bước 2: Đặt Blocker nằm ngay trước panel mục tiêu 1 bậc
+        // B2: Đặt Blocker nằm ngay trước panel mục tiêu 1 bậc
         int targetIndex = targetPanel.transform.GetSiblingIndex();
         blocker.transform.SetSiblingIndex(targetIndex - 1);
     }

@@ -25,7 +25,10 @@ public class Inventory
 
     public void AddItem(ItemData itemToAdd, int amount)
     {
-        if (itemToAdd == null || amount <= 0) return;
+        if (itemToAdd == null || amount <= 0) {
+            Debug.Log($"Inventory.cs: Không thể thêm {itemToAdd.itemName}.");
+            return;
+        }
 
         foreach (ItemStack slot in slots)
         {

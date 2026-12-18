@@ -19,9 +19,9 @@ public class ShopUI : BaseUIPanel
     {
         base.OnInit();
         filterDropdown.InitWithEnum<ItemType> (ApplyFilter);
-        InitShopButtons();
         
         shopItems.AddRange(ItemDatabase.Instance.GetAllItems());
+        InitShopButtons();
     }
 
     protected override void OnShow()
@@ -102,6 +102,10 @@ public class ShopUI : BaseUIPanel
         {
             InventoryManager.Instance.AddItem(item, 1);
             Debug.Log($"Đã mua thành công: {item.itemName}");
+        } 
+        else
+        {
+            Debug.Log($"Không thể mua: {item.itemName}");
         }
     }
 }
