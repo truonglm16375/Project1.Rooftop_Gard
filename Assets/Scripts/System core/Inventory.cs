@@ -66,4 +66,16 @@ public class Inventory
         }
         return false;
     }
+
+    public int GetItemCount(ItemData targetItem)
+    {
+        if (targetItem == null) return 0;
+
+        foreach (ItemStack slot in slots)
+        {
+            if (slot.itemData == targetItem)
+                return slot.stock;
+        }
+        return 0;
+    }
 }

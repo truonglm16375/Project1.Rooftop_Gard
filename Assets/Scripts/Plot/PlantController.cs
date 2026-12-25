@@ -24,10 +24,14 @@ public class PlantController : MonoBehaviour
     private PlantData plantData;
     public PlantStateData currentStateData { get; private set; }
     public PlantState currentState { get; private set; }
-    public int hoursDelta { get; private set; } = 0;
-    public int hoursNeededForNextState { get; private set; } = 0;
+    public int minutesDelta { get; private set; } = 0;
+    public int minutesNeededForNextState { get; private set; } = 0;
     public bool isPlanted => plantData != null;
     public PlantData CurrentPlantData => plantData;
+
+    // Bỏ qua mốc 10 phút đầu tiên ngay sau khi bắt đầu hành động (vd: gieo hạt, tưới nước)
+    // để thời gian thực tế được tính từ mốc b + 10.
+    private bool skipNextTick = false;
 
     // Event thông báo khi cây đổi trạng thái
     public static event Action<PlantState> OnPlantStateChanged;
@@ -51,55 +55,71 @@ public class PlantController : MonoBehaviour
     // Xử lí event
     private void OnEnable() 
     {
-        GameClock.OnHourPassed += HandleHourPassed;
+        GameClock.OnTenMinutesPassed += HandleTenMinutesPassed;
     }
 
     private void OnDisable() 
     {
-        GameClock.OnHourPassed -= HandleHourPassed;
+        GameClock.OnTenMinutesPassed -= HandleTenMinutesPassed;
+    }
+
+    /// <summary>
+    /// Đánh dấu hành động vừa xảy ra ở mốc phút b -> bắt đầu tính giờ từ mốc b + 10.
+    /// </summary>
+    public void DeferNextTick()
+    {
+        skipNextTick = true;
     }
 
     //===================================
     // Xử lí Event
     //===================================
-    private void HandleHourPassed(int hoursPassed)
+    private void HandleTenMinutesPassed(int minutesPassed)
     {
-        if (!isPlanted) return;
+        if (!isPlanted || minutesPassed <= 0) return;
+
+        if (skipNextTick)
+        {
+            skipNextTick = false;
+            minutesPassed -= GameClock.STEP_MINUTES;
+            if (minutesPassed <= 0) return;
+        }
+
         if (currentStateData.needWater && !plotController.isWatered) return;
-        Grow(hoursPassed);
+        Grow(minutesPassed);
     }
 
-    public void Grow(int hours = 1)
+    public void Grow(int minutes = GameClock.STEP_MINUTES)
     {
         if (!isPlanted) return;
         if (currentState == PlantState.Mature) return;
 
-        hoursDelta += hours;
+        minutesDelta += minutes;
 
         // Tăng trưởng tuần tự: Seed (0) -> Sprout (1) -> Growing 1,2,3 (2,3,4) -> Mature (5)
-        while (hoursNeededForNextState > 0 && hoursDelta >= hoursNeededForNextState)
+        while (minutesNeededForNextState > 0 && minutesDelta >= minutesNeededForNextState)
         {
-            hoursDelta -= hoursNeededForNextState;
+            minutesDelta -= minutesNeededForNextState;
             if (currentState < PlantState.Mature) {
-                ChangePlantState(currentState + 1);
+                ChangePlantState(currentState, 2);
             }
             else {
-                hoursDelta = 0;
+                minutesDelta = 0;
                 break;
             }
         }
     }
 
-    public void ChangePlantState(PlantState newState)
+    public void ChangePlantState(PlantState state, int code)
     {
         if(currentStateData.needWater) plotController.ConsumeWater();
 
-        currentStateData = plantData.GetPlantStateData(newState);
+        currentStateData = plantData.GetPlantStateData(state, code);
         currentState = currentStateData.state;
         OnPlantStateChanged?.Invoke(currentState);
 
         spriteRenderer.sprite = currentStateData.sprite;
-        hoursNeededForNextState = currentStateData.timeNeeded;
+        minutesNeededForNextState = currentStateData.timeNeeded;
     }
 
     //===================================
@@ -110,8 +130,9 @@ public class PlantController : MonoBehaviour
         if (data == null) return;
 
         plantData = data;
-        hoursDelta = 0;
-        ChangePlantState(PlantState.Seed);
+        minutesDelta = 0;
+        skipNextTick = true; // Tính thời gian bắt đầu từ mốc b + 10
+        ChangePlantState(PlantState.Seed, 1);
     }
     public void Harvest()
     {
@@ -122,7 +143,9 @@ public class PlantController : MonoBehaviour
         );
         if (plantData.canRegrow)
         {
-            ChangePlantState(PlantState.Growing3);
+            minutesDelta = 0;
+            skipNextTick = true; // Tái sinh từ mốc b + 10
+            ChangePlantState(currentState, 0);
         }
         else
         {
@@ -132,8 +155,9 @@ public class PlantController : MonoBehaviour
     public void ClearPlant()
     {
         plantData = null;
-        hoursDelta = 0;
-        hoursNeededForNextState = 0;
+        minutesDelta = 0;
+        minutesNeededForNextState = 0;
+        skipNextTick = false;
         if (spriteRenderer != null)
         {
             spriteRenderer.sprite = null;

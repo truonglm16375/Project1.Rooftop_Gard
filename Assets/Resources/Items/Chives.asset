@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a0785a3bcdd09a40ac28f820df80e7f, type: 3}
+  m_Name: Chives
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemName: "H\xE0nh l\xE1"
+  itemIcon: {fileID: 8336378816467804017, guid: a5eb648c5da126a42ba24e2f5b759315, type: 3}
+  description: "C\u1ECDng xanh t\u01B0\u01A1i, m\xF9i th\u01A1m d\u1ECBu, gi\xFAp
+    m\xF3n \u0103n th\xEAm d\u1EADy v\u1ECB v\xE0 b\u1EAFt m\u1EAFt."
+  itemType: 2
+  price: 2000
+  sellPrice: 1000

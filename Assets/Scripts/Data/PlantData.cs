@@ -7,7 +7,7 @@ public struct PlantStateData
 {
     public PlantState state;
     public Sprite sprite;
-    public int timeNeeded; // Tính theo giờ (hours)
+    public int timeNeeded; // Tính theo phút (minutes)
     public bool needWater;
 }
 
@@ -25,7 +25,7 @@ public class PlantData : ScriptableObject
     public bool canRegrow;
     public int minYield;
     public int maxYield;
-    public PlantProductData plantProduct;
+    public ItemData plantProduct;
 
     public Sprite GetSpriteforState(PlantState target)
     {
@@ -47,13 +47,21 @@ public class PlantData : ScriptableObject
         return -1;
     }
 
-    public PlantStateData GetPlantStateData(PlantState target)
+    public PlantStateData GetPlantStateData(PlantState target, int code)
     {
         if (stateData == null) return default;
-        foreach (var item in stateData)
+       
+        for (int i = 0; i < stateData.Length; i++)
         {
-            if (item.state == target) return item;
+            if (stateData[i].state == target)
+            {
+                if (code == 0) return stateData[i-1];
+                if (code == 1) return stateData[i];
+                else return stateData[i+1];
+            }
         }
+
+        // Trả về giá trị mặc định nếu không tìm thấy target (hoặc throw exception tùy logic của bạn)
         return default;
     }
     

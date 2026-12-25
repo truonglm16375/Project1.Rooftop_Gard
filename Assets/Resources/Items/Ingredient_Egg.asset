@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a0785a3bcdd09a40ac28f820df80e7f, type: 3}
+  m_Name: Ingredient_Egg
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemName: "Tr\u1EE9ng g\xE0"
+  itemIcon: {fileID: 935570658831797173, guid: 7d719cc107c0336499d068d6dcbcef0e, type: 3}
+  description: "Tr\u1EE9ng g\xE0 ta l\xF2ng \u0111\u1ECF b\xE9o ng\u1EADy, nguy\xEAn
+    li\u1EC7u c\u01A1 b\u1EA3n cho c\xE1c m\xF3n \u0103n h\u1EB1ng ng\xE0y."
+  itemType: 2
+  price: 4000
+  sellPrice: 2000

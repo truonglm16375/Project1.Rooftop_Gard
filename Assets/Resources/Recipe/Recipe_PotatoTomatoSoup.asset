@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf79c180af05ee0439a034d9bd982e31, type: 3}
+  m_Name: Recipe_PotatoTomatoSoup
+  m_EditorClassIdentifier: Assembly-CSharp::RecipeData
+  image: {fileID: 4037085252015629318, guid: dad3fbc12666a1c439d0186608d23880, type: 3}
+  cookingTime: 120
+  resultDish: {fileID: 11400000, guid: b4ff97c8f0c994348bdf80646395c18d, type: 2}
+  description: "M\xF3n canh d\xE2n d\xE3, gi\xE0u tinh b\u1ED9t v\xE0 vitamin. M\u1EB9o
+    nh\u1ECF: x\xE0o s\u01A1 c\xE0 chua v\u1EDBi khoai t\xE2y tr\u01B0\u1EDBc khi
+    \u0111\u1ED5 n\u01B0\u1EDBc s\xF4i gi\xFAp n\u01B0\u1EDBc canh l\xEAn m\xE0u
+    \u0111\u1ECF \u0111\u1EB9p v\xE0 khoai \u0111\u1EADm v\u1ECB h\u01A1n."
+  ingredients:
+  - item: {fileID: 11400000, guid: 83698bdb22669dd4ab33cbde1eecc20e, type: 2}
+    amount: 2
+  - item: {fileID: 11400000, guid: 17012c1819da3eb44a97e7e41f974641, type: 2}
+    amount: 2
+  - item: {fileID: 11400000, guid: f492f85473dce0c4a9fef4175af6cdf1, type: 2}
+    amount: 1
+  steps:
+  - "G\u1ECDt v\u1ECF khoai t\xE2y, c\u1EAFt mi\u1EBFng vu\xF4ng v\u1EEBa \u0103n
+    r\u1ED3i ng\xE2m n\u01B0\u1EDBc cho kh\u1ECFi th\xE2m; c\xE0 chua th\xE1i m\xFAi
+    cau."
+  - "Phi th\u01A1m \u0111\u1EA7u h\xE0nh, cho c\xE0 chua v\xE0o x\xE0o m\u1EC1m ra
+    s\u1ED1t r\u1ED3i th\xEAm khoai t\xE2y \u0111\u1EA3o \u0111\u1EC1u."
+  - "\u0110\u1ED5 n\u01B0\u1EDBc l\u1ECDc v\xE0o \u0111un s\xF4i, h\u1EA1 nh\u1ECF
+    l\u1EEDa ninh \u0111\u1EBFn khi khoai t\xE2y ch\xEDn b\u1EDF."
+  - "N\xEAm gia v\u1ECB v\u1EEBa \u0103n, r\u1EAFc h\xE0nh l\xE1 c\u1EAFt nh\u1ECF
+    r\u1ED3i t\u1EAFt b\u1EBFp."
