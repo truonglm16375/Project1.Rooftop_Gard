@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89b8e1babce31f148987031e34444ca8, type: 3}
+  m_Name: Plant_Potato
+  m_EditorClassIdentifier: Assembly-CSharp::PlantData
+  Name: "Khoai t\xE2y"
+  icon: {fileID: -8884396115126441648, guid: e3519e4fe0d0a6a43b96502c78823057, type: 3}
+  stateData:
+  - state: 0
+    sprite: {fileID: -816414120042222350, guid: cd1600087f31fb545b4b27f62cd94024, type: 3}
+    timeNeeded: 60
+    needWater: 1
+  - state: 1
+    sprite: {fileID: 4491074055593037319, guid: a201d8c1948ee854fa62b94d78d35ae9, type: 3}
+    timeNeeded: 120
+    needWater: 1
+  - state: 2
+    sprite: {fileID: -7156567039118084260, guid: a201d8c1948ee854fa62b94d78d35ae9, type: 3}
+    timeNeeded: 120
+    needWater: 1
+  - state: 3
+    sprite: {fileID: 7808378950389930085, guid: a201d8c1948ee854fa62b94d78d35ae9, type: 3}
+    timeNeeded: 120
+    needWater: 1
+  - state: 5
+    sprite: {fileID: 5087209644694432568, guid: a201d8c1948ee854fa62b94d78d35ae9, type: 3}
+    timeNeeded: 0
+    needWater: 0
+  canRegrow: 1
+  minYield: 3
+  maxYield: 5
+  plantProduct: {fileID: 11400000, guid: 83698bdb22669dd4ab33cbde1eecc20e, type: 2}

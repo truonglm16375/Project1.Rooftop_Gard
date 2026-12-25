@@ -61,6 +61,7 @@ public sealed class InventoryManager : MonoBehaviour
     public List<ItemStack> GetItemsByType<T>() where T : ItemData => _playerInventory.GetItemsByType<T>();
     public void AddItem(ItemData item, int amount) => _playerInventory.AddItem(item, amount);
     public bool SubtractItem(ItemData item, int amount) => _playerInventory.SubtractItem(item, amount);
+    public int GetItemCount(ItemData item) => _playerInventory.GetItemCount(item);
 
     // Dùng cho tính năng Load game sau này
     public void LoadInventory(Inventory loadedInventory)

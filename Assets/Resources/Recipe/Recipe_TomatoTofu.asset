@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf79c180af05ee0439a034d9bd982e31, type: 3}
+  m_Name: Recipe_TomatoTofu
+  m_EditorClassIdentifier: Assembly-CSharp::RecipeData
+  image: {fileID: 8361829205079916954, guid: e88bb0c350aaba4489b90b37967e96f8, type: 3}
+  cookingTime: 30
+  resultDish: {fileID: 11400000, guid: 7246bbee898791d44bbd44e579a8a550, type: 2}
+  description: "\u0110\u1EADu ph\u1EE5 m\u1EC1m b\xE9o h\xF2a quy\u1EC7n v\u1EDBi
+    s\u1ED1t c\xE0 chua chua ng\u1ECDt. N\xEAn r\xE1n s\u01A1 \u0111\u1EADu cho v\xE0ng
+    m\u1EB7t tr\u01B0\u1EDBc khi s\u1ED1t \u0111\u1EC3 mi\u1EBFng \u0111\u1EADu kh\xF4ng
+    b\u1ECB n\xE1t khi \u0111\u1EA3o."
+  ingredients:
+  - item: {fileID: 11400000, guid: 17012c1819da3eb44a97e7e41f974641, type: 2}
+    amount: 3
+  - item: {fileID: 11400000, guid: c24e386c592cb1149adcb32f7209bbc8, type: 2}
+    amount: 2
+  - item: {fileID: 11400000, guid: f492f85473dce0c4a9fef4175af6cdf1, type: 2}
+    amount: 1
+  steps:
+  - "C\u1EAFt \u0111\u1EADu ph\u1EE5 th\xE0nh mi\u1EBFng vu\xF4ng v\u1EEBa \u0103n,
+    r\xE1n v\xE0ng \u0111\u1EC1u c\xE1c m\u1EB7t r\u1ED3i v\u1EDBt ra."
+  - "C\xE0 chua b\u0103m nh\u1ECF, h\xE0nh l\xE1 th\xE1i kh\xFAc."
+  - "Phi th\u01A1m ph\u1EA7n \u0111\u1EA7u h\xE0nh, cho c\xE0 chua v\xE0o d\u1EA7m
+    nhuy\u1EC5n th\xE0nh s\u1ED1t."
+  - "Th\u1EA3 \u0111\u1EADu ph\u1EE5 v\xE0o \u0111un nh\u1ECF l\u1EEDa cho th\u1EA5m
+    s\u1ED1t, r\u1EAFc h\xE0nh l\xE1 r\u1ED3i th\u01B0\u1EDFng th\u1EE9c."

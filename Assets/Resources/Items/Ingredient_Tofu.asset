@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a0785a3bcdd09a40ac28f820df80e7f, type: 3}
+  m_Name: Ingredient_Tofu
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemName: "\u0110\u1EADu ph\u1EE5"
+  itemIcon: {fileID: -5239675809813848582, guid: 93249df3b06483645afc117ff9b255af, type: 3}
+  description: "\u0110\u1EADu ph\u1EE5 non m\u1EC1m m\u1ECBn, th\u1EA5m gia v\u1ECB
+    r\u1EA5t nhanh khi kho ho\u1EB7c s\u1ED1t."
+  itemType: 2
+  price: 5000
+  sellPrice: 2500

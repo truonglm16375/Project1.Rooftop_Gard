@@ -90,6 +90,10 @@ public class PlotController : MonoBehaviour, IPointerClickHandler
     }
     public void OnTuoiNuocButton()
     {
+        if (!isWatered && plantController != null)
+        {
+            plantController.DeferNextTick(); // Tính giờ từ mốc b + 10
+        }
         isWatered = true;
         DisableActionMenu();
     }
